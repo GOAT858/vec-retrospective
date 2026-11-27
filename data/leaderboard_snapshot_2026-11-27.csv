@@ -1,0 +1,1032 @@
+phase,row,kind,track,team,org,total,t1,t2,t3,t1_e12_5,t2_heart_extrap_e12_5,t2_embryo_interp_e7_75,t3_bcatenin,t1_e10_5,t2_heart_interp_e8_5,t2_heart_extrap_e10_5,t2_embryo_interp_e7_5,t3_gata4
+P3_test,1,official,HUMAN,IterCell-WCL,IterMIX Labs,248.0,86.8,82.8,78.3,86.8,81.4,84.2,78.3,,,,,
+P3_test,2,official,HUMAN,Mechano,Fudan University,246.7,89.0,79.1,78.6,89.0,77.1,81.1,78.6,,,,,
+P3_test,3,official,HUMAN,wanwan,Independent researcher,246.7,86.7,80.6,79.3,86.7,79.7,81.6,79.3,,,,,
+P3_test,4,official,HUMAN,Jiyang,tuiyan.ai,244.3,84.6,79.7,79.9,84.6,78.0,81.5,79.9,,,,,
+P3_test,5,official,HUMAN,Morphora,Capital Medical University,244.1,87.5,78.2,78.4,87.5,76.3,80.1,78.4,,,,,
+P3_test,6,official,HUMAN,ForgeSystem,ModelBest,243.5,84.3,79.7,79.5,84.3,78.3,81.2,79.5,,,,,
+P3_test,7,official,HUMAN,ICT-666,Institute of Computing Technology,242.2,82.4,80.1,79.7,82.4,78.7,81.6,79.7,,,,,
+P3_test,8,official,HUMAN,Meristem,HKU,240.1,82.4,80.0,77.7,82.4,79.9,80.1,77.7,,,,,
+P3_test,9,official,HUMAN,brainmu team,Beijing Academy of Artificial Intelligence,240.0,84.3,79.0,76.7,84.3,77.1,80.9,76.7,,,,,
+P3_test,10,official,AGENT,MR-CAS,University of Chinese Academy of Sciences,238.3,82.4,79.4,76.6,82.4,77.1,81.6,76.6,,,,,
+P3_test,11,official,AGENT,XDENOVO LABS,"Shanghai Xdenovo Biotechnology Co., Ltd.",238.0,83.8,77.9,76.3,83.8,75.1,80.7,76.3,,,,,
+P3_test,12,official,AGENT,Huang,HDU,237.1,81.2,80.1,75.7,81.2,79.0,81.3,75.7,,,,,
+P3_test,13,official,HUMAN,dzp2095,The Hong Kong University of Science and Technology,236.9,81.3,80.0,75.6,81.3,78.4,81.5,75.6,,,,,
+P3_test,14,official,AGENT,zzzzz,Independent researcher,236.7,81.2,80.4,75.1,81.2,79.2,81.7,75.1,,,,,
+P3_test,15,official,AGENT,🌟,MIT,236.6,81.3,80.0,75.4,81.3,78.6,81.3,75.4,,,,,
+P3_test,16,official,AGENT,Monnov,Independent researcher,236.5,81.1,80.0,75.5,81.1,78.4,81.5,75.5,,,,,
+P3_test,17,official,AGENT,Anonymous,Anonymous,236.4,81.1,79.9,75.5,81.1,78.4,81.4,75.5,,,,,
+P3_test,18,official,AGENT,stan,STU,236.4,81.5,80.1,74.8,81.5,78.7,81.5,74.8,,,,,
+P3_test,19,official,AGENT,Poppin Party,Independent researcher,236.4,81.3,80.2,74.9,81.3,79.0,81.3,74.9,,,,,
+P3_test,20,official,AGENT,LiLILI,ZJU,236.0,81.2,80.0,74.9,81.2,78.7,81.3,74.9,,,,,
+P3_test,21,official,HUMAN,Virtuo_NAAMII,IOE Pulchowk,235.9,81.9,77.3,76.8,81.9,75.6,79.0,76.8,,,,,
+P3_test,22,partner,HUMAN,EigenLab Yukon,,235.8,82.8,76.7,76.3,82.8,74.9,78.6,76.3,,,,,
+P3_test,23,official,HUMAN,AIbio,oxtium,235.8,81.9,79.2,74.7,81.9,77.6,80.8,74.7,,,,,
+P3_test,24,official,HUMAN,ooooo,PI,235.6,81.2,79.4,75.1,81.2,77.8,80.9,75.1,,,,,
+P3_test,25,official,AGENT,Pereznegron,MIT,235.4,81.1,79.5,74.8,81.1,77.6,81.4,74.8,,,,,
+P3_test,26,official,HUMAN,maple,Independent researcher,235.4,82.3,76.9,76.2,82.3,74.2,79.6,76.2,,,,,
+P3_test,27,official,HUMAN,AAALongGe,CityU,235.0,80.9,79.0,75.2,80.9,77.9,80.1,75.2,,,,,
+P3_test,28,official,HUMAN,yoshi,Zhejiang University,235.0,80.4,80.0,74.6,80.4,78.6,81.4,74.6,,,,,
+P3_test,29,official,HUMAN,SZU,SZU,234.7,77.9,78.9,77.8,77.9,79.2,78.5,77.8,,,,,
+P3_test,30,official,HUMAN,spirit,Peking university,234.5,81.1,78.9,74.5,81.1,77.5,80.4,74.5,,,,,
+P3_test,31,official,AGENT,FgVE,Tsinghua University,233.9,78.2,77.6,78.0,78.2,77.2,78.1,78.0,,,,,
+P3_test,32,official,HUMAN,Fang,PI,233.8,81.2,77.6,75.0,81.2,75.0,80.2,75.0,,,,,
+P3_test,33,official,HUMAN,Virtual Hub,Westlake University,233.6,80.8,77.7,75.1,80.8,75.3,80.1,75.1,,,,,
+P3_test,34,official,HUMAN,GOGOGO,Cityu,233.6,81.0,77.4,75.2,81.0,74.5,80.3,75.2,,,,,
+P3_test,35,official,HUMAN,chenfy@zhanglab,CancerPKU,233.2,84.2,76.3,72.7,84.2,71.8,80.9,72.7,,,,,
+P3_test,36,official,HUMAN,doubleujz,11,233.0,82.0,77.5,73.5,82.0,77.0,78.0,73.5,,,,,
+P3_test,37,official,HUMAN,gbuBio,Great Bay University,232.5,85.7,74.6,72.2,85.7,72.3,76.8,72.2,,,,,
+P3_test,38,official,HUMAN,我,大湾区大学,232.4,85.5,74.6,72.3,85.5,72.3,76.8,72.3,,,,,
+P3_test,39,official,HUMAN,虚拟胚胎,复旦大学基础医学院,232.3,85.7,72.8,73.8,85.7,67.7,78.0,73.8,,,,,
+P3_test,40,official,HUMAN,This is a Team,Independent researcher,232.2,81.0,76.1,75.1,81.0,72.3,79.9,75.1,,,,,
+P3_test,41,official,HUMAN,Teeeeam,City University of Hong Kong (Dongguan),232.1,81.0,76.5,74.6,81.0,74.2,78.8,74.6,,,,,
+P3_test,42,official,HUMAN,baoziyucha,[contact removed],231.8,79.9,78.0,73.9,79.9,76.1,80.0,73.9,,,,,
+P3_test,43,official,HUMAN,KTL,Beihang University,231.1,81.2,75.3,74.6,81.2,73.1,77.5,74.6,,,,,
+P3_test,44,official,HUMAN,Hongze,Independent researcher,231.1,81.0,75.0,75.2,81.0,71.8,78.1,75.2,,,,,
+P3_test,45,official,HUMAN,xuexi,HIT,231.1,80.8,75.5,74.7,80.8,73.2,77.9,74.7,,,,,
+P3_test,46,official,HUMAN,xuexi2,hit,231.0,80.9,75.7,74.4,80.9,73.9,77.4,74.4,,,,,
+P3_test,47,official,AGENT,Ivan & Arnav,Independent Researcher,230.6,81.2,76.9,72.5,81.2,74.5,79.2,72.5,,,,,
+P3_test,48,official,HUMAN,I&E-NTJ,KAIST,230.6,79.8,75.6,75.2,79.8,71.3,79.9,75.2,,,,,
+P3_test,49,official,HUMAN,Acc.,University of Tokyo,230.3,81.4,76.3,72.6,81.4,74.2,78.4,72.6,,,,,
+P3_test,50,official,AGENT,dianzikejidaxue,dianzikejidaxue,230.1,81.2,74.1,74.7,81.2,73.4,74.9,74.7,,,,,
+P3_test,51,official,AGENT,stanford team,stanford,230.0,81.2,74.1,74.7,81.2,73.3,74.9,74.7,,,,,
+P3_test,52,official,HUMAN,PhAI Labs 2,PhAI Labs,229.9,81.1,74.3,74.5,81.1,70.6,78.1,74.5,,,,,
+P3_test,53,official,HUMAN,cookie,Independent researcher,229.8,81.2,74.0,74.5,81.2,70.6,77.5,74.5,,,,,
+P3_test,54,official,AGENT,NUS_Lab,NUS,229.3,81.1,73.3,74.9,81.1,73.3,73.3,74.9,,,,,
+P3_test,55,official,HUMAN,orange,Shenzhen University,229.2,85.1,71.8,72.4,85.1,71.4,72.1,72.4,,,,,
+P3_test,56,official,HUMAN,PhAI Labs,PhAI Labs,228.9,81.2,73.3,74.3,81.2,69.7,77.0,74.3,,,,,
+P3_test,57,official,HUMAN,hhhh,PI,228.7,81.1,72.9,74.7,81.1,71.9,73.8,74.7,,,,,
+P3_test,58,official,HUMAN,Olivia,University of Oxford,228.3,81.9,78.7,67.8,81.9,76.3,81.1,67.8,,,,,
+P3_test,59,official,HUMAN,IterCell CLong,Itermix Labs,228.0,76.8,76.9,74.3,76.8,73.7,80.1,74.3,,,,,
+P3_test,60,official,HUMAN,Jerry,Independent researcher,227.8,80.7,74.8,72.3,80.7,70.9,78.7,72.3,,,,,
+P3_test,61,official,HUMAN,PP,ICT,227.4,75.6,78.2,73.7,75.6,75.6,80.8,73.7,,,,,
+P3_test,62,official,HUMAN,F,Independent researcher,226.8,85.0,71.8,70.0,85.0,71.6,72.0,70.0,,,,,
+P3_test,63,official,AGENT,makabaka,Independent researcher,226.4,78.6,74.7,73.0,78.6,72.5,76.9,73.0,,,,,
+P3_test,64,official,HUMAN,GBU-AIVC,HKBU,226.2,83.8,70.3,72.1,83.8,70.5,70.2,72.1,,,,,
+P3_test,65,official,HUMAN,x69a,Independent researcher,225.7,78.2,74.9,72.6,78.2,68.8,81.1,72.6,,,,,
+P3_test,66,official,HUMAN,bridge,GBU,225.7,85.0,70.3,70.3,85.0,70.9,69.8,70.3,,,,,
+P3_test,67,official,HUMAN,YYS,Independent researcher,225.4,84.6,70.3,70.4,84.6,70.3,70.4,70.4,,,,,
+P3_test,68,official,HUMAN,in,Independent researcher,225.4,80.9,71.0,73.5,80.9,65.0,77.0,73.5,,,,,
+P3_test,69,official,HUMAN,x69z,Independent researcher,225.3,77.3,75.0,73.0,77.3,69.8,80.2,73.0,,,,,
+P3_test,70,official,HUMAN,Lan,NKU,225.0,76.3,73.5,75.2,76.3,65.9,81.2,75.2,,,,,
+P3_test,71,official,AGENT,Padu,GIBH,224.9,79.0,71.2,74.8,79.0,67.0,75.3,74.8,,,,,
+P3_test,72,official,HUMAN,wdsxx0610,Independent researcher,224.9,83.0,69.7,72.2,83.0,68.5,70.8,72.2,,,,,
+P3_test,73,official,AGENT,Brown,CMU,224.8,79.4,76.6,68.8,79.4,74.2,79.1,68.8,,,,,
+P3_test,74,official,HUMAN,Bioinfo Lab,shenzhen university,224.4,82.6,69.6,72.2,82.6,70.4,68.8,72.2,,,,,
+P3_test,75,official,HUMAN,kaikai,CPU,224.1,81.2,70.9,72.0,81.2,70.6,71.2,72.0,,,,,
+P3_test,76,official,HUMAN,K16,Independent researcher,224.0,81.3,72.7,70.0,81.3,68.9,76.4,70.0,,,,,
+P3_test,77,official,HUMAN,Yang,Sichuan university,223.5,78.3,71.9,73.3,78.3,66.5,77.3,73.3,,,,,
+P3_test,78,official,HUMAN,Partytime,CUHK,223.3,80.1,69.6,73.6,80.1,66.6,72.7,73.6,,,,,
+P3_test,79,official,HUMAN,Sun Latte​​,Independent researcher,223.1,80.4,72.7,70.0,80.4,68.9,76.4,70.0,,,,,
+P3_test,80,official,HUMAN,hellobrain,shanghaitech university,223.1,76.1,74.8,72.1,76.1,69.9,79.7,72.1,,,,,
+P3_test,81,official,HUMAN,hti,Independent researcher,222.4,80.9,68.0,73.5,80.9,65.6,70.3,73.5,,,,,
+P3_test,82,official,HUMAN,Independent,Independent researcher,221.8,80.0,68.6,73.2,80.0,65.5,71.7,73.2,,,,,
+P3_test,83,official,HUMAN,Yellowyellow,CUHK,221.6,80.9,71.8,68.9,80.9,67.7,76.0,68.9,,,,,
+P3_test,84,official,HUMAN,VES,Independent researcher,220.4,73.5,73.4,73.5,73.5,69.7,77.1,73.5,,,,,
+P3_test,85,official,HUMAN,Bat,Peking University,219.7,79.4,70.7,69.5,79.4,71.3,70.1,69.5,,,,,
+P3_test,86,official,HUMAN,ratec,Independent researcher,218.7,83.7,66.7,68.4,83.7,63.4,69.9,68.4,,,,,
+P3_test,87,official,HUMAN,GGGBBB,Independent researcher,218.5,83.2,67.5,67.9,83.2,66.4,68.5,67.9,,,,,
+P3_test,88,official,HUMAN,FIsnakkl,Independent,218.5,78.2,70.9,69.4,78.2,63.4,78.3,69.4,,,,,
+P3_test,89,official,AGENT,Luke Finigan,independent,218.1,72.1,74.4,71.5,72.1,72.5,76.4,71.5,,,,,
+P3_test,90,official,HUMAN,OK,Independent researcher,218.0,77.6,73.1,67.3,77.6,74.7,71.5,67.3,,,,,
+P3_test,91,official,HUMAN,KK,Independent researcher,217.6,84.1,70.1,63.4,84.1,69.5,70.8,63.4,,,,,
+P3_test,92,official,HUMAN,WeiQA,Independent researcher,217.1,73.8,73.9,69.4,73.8,68.3,79.5,69.4,,,,,
+P3_test,93,official,HUMAN,hk-embryo,Independent researcher,217.0,79.0,66.9,71.1,79.0,60.5,73.3,71.1,,,,,
+P3_test,94,official,HUMAN,Zhang Qin,Independent researcher,216.9,80.0,67.7,69.1,80.0,66.2,69.2,69.1,,,,,
+P3_test,95,official,HUMAN,zlm,Independent researcher,216.7,83.5,71.5,61.8,83.5,71.6,71.4,61.8,,,,,
+P3_test,96,official,HUMAN,Moon,independent researcher,216.7,79.2,65.1,72.4,79.2,61.6,68.5,72.4,,,,,
+P3_test,97,official,AGENT,IAI Lab（HIT）,Harbin Institute of Technology,216.1,79.9,67.9,68.3,79.9,63.5,72.3,68.3,,,,,
+P3_test,98,official,HUMAN,The Null Hypothesis,Permanence Bio,215.9,77.0,70.5,68.5,77.0,65.4,75.5,68.5,,,,,
+P3_test,99,official,HUMAN,Wuli,University of Hamburg,215.7,76.4,68.0,71.3,76.4,67.8,68.2,71.3,,,,,
+P3_test,100,official,HUMAN,HHHIIITTT,Harbin Institute of Technology,215.7,82.0,70.4,63.4,82.0,68.2,72.6,63.4,,,,,
+P3_test,101,official,HUMAN,yellowpink,CUHK,215.5,80.0,68.7,66.8,80.0,65.4,71.9,66.8,,,,,
+P3_test,102,official,AGENT,JLShen,University of Alberta,215.5,77.1,70.0,68.4,77.1,66.4,73.6,68.4,,,,,
+P3_test,103,official,HUMAN,chong,Independent researcher,215.4,75.1,67.8,72.4,75.1,65.0,70.7,72.4,,,,,
+P3_test,104,official,HUMAN,haoyanan,independent researcher,215.2,79.2,67.0,69.1,79.2,64.7,69.3,69.1,,,,,
+P3_test,105,official,HUMAN,Shine Star,Independent researcher,214.6,84.3,68.9,61.4,84.3,68.0,69.9,61.4,,,,,
+P3_test,106,official,HUMAN,USAWEI,Independent researcher,213.9,77.4,62.7,73.8,77.4,52.3,73.2,73.8,,,,,
+P3_test,107,official,HUMAN,Vivi,Shenzhen University,213.8,81.2,68.0,64.5,81.2,66.6,69.4,64.5,,,,,
+P3_test,108,official,AGENT,moonshot,Kumamoto University,213.7,78.6,68.2,66.9,78.6,69.4,67.0,66.9,,,,,
+P3_test,109,official,HUMAN,Chili,CRE Life,213.5,74.3,66.6,72.6,74.3,63.0,70.3,72.6,,,,,
+P3_test,110,official,AGENT,AgenticScientist Lab,Independent Researcher,213.4,73.1,68.7,71.5,73.1,69.0,68.4,71.5,,,,,
+P3_test,111,official,HUMAN,Eternal Existence,"Hangzhou Weiyin Technology Co., Ltd",213.2,77.4,68.1,67.7,77.4,64.1,72.1,67.7,,,,,
+P3_test,112,official,AGENT,Replay,Independent researcher,213.2,75.7,65.3,72.2,75.7,60.0,70.6,72.2,,,,,
+P3_test,113,official,HUMAN,Yeah,Independent researcher,213.1,85.1,56.2,71.8,85.1,43.1,69.3,71.8,,,,,
+P3_test,114,official,AGENT,Cute,claf,212.8,73.3,67.0,72.5,73.3,63.7,70.3,72.5,,,,,
+P3_test,115,official,HUMAN,小奶龙,Monash University,212.5,75.6,66.7,70.2,75.6,65.3,68.1,70.2,,,,,
+P3_test,116,official,HUMAN,TeamDino,Columbia University,212.4,81.0,61.8,69.6,81.0,54.8,68.9,69.6,,,,,
+P3_test,117,official,HUMAN,噜噜,Independent researcher,211.8,75.5,67.0,69.3,75.5,64.0,70.0,69.3,,,,,
+P3_test,118,official,HUMAN,shrike,independent researcher,211.7,76.2,66.8,68.7,76.2,64.5,69.0,68.7,,,,,
+P3_test,119,official,HUMAN,syouya_tobita,Independent researcher,211.3,80.9,63.1,67.4,80.9,57.1,69.1,67.4,,,,,
+P3_test,120,official,HUMAN,KanyeWest,SundayService,211.3,76.5,63.4,71.4,76.5,54.0,72.7,71.4,,,,,
+P3_test,121,official,HUMAN,bioinfo,szu,211.3,84.8,68.7,57.7,84.8,67.4,70.0,57.7,,,,,
+P3_test,122,official,HUMAN,Just Do it,Independent researcher,210.9,77.7,58.5,74.8,77.7,45.9,71.0,74.8,,,,,
+P3_test,123,official,HUMAN,fish,LinGang,210.1,74.1,68.4,67.5,74.1,68.5,68.3,67.5,,,,,
+P3_test,124,official,HUMAN,we are the best,UCAS,209.5,78.8,65.2,65.4,78.8,60.6,69.9,65.4,,,,,
+P3_test,125,official,HUMAN,maryambani,Université de Montréal,209.3,75.1,66.4,67.8,75.1,62.9,69.9,67.8,,,,,
+P3_test,126,official,HUMAN,GreenImage Lab,Independent researcher,209.2,75.7,60.5,73.1,75.7,50.8,70.1,73.1,,,,,
+P3_test,127,official,HUMAN,sxnx,Independent researcher,208.7,76.1,66.3,66.3,76.1,62.7,69.9,66.3,,,,,
+P3_test,128,official,AGENT,zw.Meng,Independent researcher,208.4,74.7,59.7,74.0,74.7,50.5,68.9,74.0,,,,,
+P3_test,129,official,AGENT,ChickenAssassin,Independent researcher,207.9,73.6,66.2,68.1,73.6,63.6,68.7,68.1,,,,,
+P3_test,130,official,AGENT,somebody,KRIBB,207.9,77.0,59.6,71.3,77.0,51.3,67.9,71.3,,,,,
+P3_test,131,official,HUMAN,Terminator,Zhejiang University,207.6,79.1,62.8,65.7,79.1,55.9,69.7,65.7,,,,,
+P3_test,132,official,HUMAN,Gene,Beijing University of Posts and Telecommunications,207.1,80.0,63.6,63.4,80.0,57.7,69.5,63.4,,,,,
+P3_test,133,official,HUMAN,Foldna,Independent researcher,206.8,78.9,68.3,59.5,78.9,64.5,72.2,59.5,,,,,
+P3_test,134,official,HUMAN,BioInfo Lab@GBU,Great Bay University,206.6,80.7,64.3,61.6,80.7,60.1,68.5,61.6,,,,,
+P3_test,135,official,HUMAN,zhuanjia_noob,Independent researcher,206.5,74.7,60.8,71.0,74.7,48.6,73.0,71.0,,,,,
+P3_test,136,official,HUMAN,BioCosmos X,BioCosmos X,206.0,76.0,64.6,65.4,76.0,60.6,68.6,65.4,,,,,
+P3_test,137,official,HUMAN,Desigene,Independent researcher,206.0,73.5,73.8,58.7,73.5,67.2,80.3,58.7,,,,,
+P3_test,138,official,HUMAN,Venkt,VIT,205.7,75.6,65.7,64.3,75.6,63.7,67.7,64.3,,,,,
+P3_test,139,official,AGENT,HRain,Independent researcher,205.6,71.9,64.3,69.4,71.9,63.2,65.5,69.4,,,,,
+P3_test,140,official,HUMAN,Mithril,Indian Institute of Technology Madras,205.6,74.8,66.6,64.2,74.8,62.5,70.8,64.2,,,,,
+P3_test,141,official,AGENT,mimikyu,Korea Research Institute of Bioscience and Biotechnology (KRIBB),205.6,74.2,64.4,67.0,74.2,58.0,70.7,67.0,,,,,
+P3_test,142,official,HUMAN,"ak,.sjhbfg ailjus","asnjmbdfrv ,ahs",205.4,74.7,66.5,64.2,74.7,62.2,70.8,64.2,,,,,
+P3_test,143,official,HUMAN,judges_nerve,Independent researcher,205.3,69.9,65.5,69.9,69.9,54.6,76.4,69.9,,,,,
+P3_test,144,official,HUMAN,JamesPursuingPhD,Independent researcher,205.1,71.4,63.3,70.4,71.4,55.5,71.2,70.4,,,,,
+P3_test,145,official,AGENT,idle_gpu,independent researcher,204.9,72.7,64.5,67.7,72.7,60.5,68.4,67.7,,,,,
+P3_test,146,official,AGENT,Rafael,Independent Researcher,204.9,71.6,61.6,71.7,71.6,54.3,68.9,71.7,,,,,
+P3_test,147,official,HUMAN,11111,哈尔滨工业大学,204.7,80.9,71.5,52.4,80.9,66.0,77.0,52.4,,,,,
+P3_test,148,official,AGENT,Verity,Independent researcher,204.7,69.8,67.3,67.6,69.8,65.1,69.4,67.6,,,,,
+P3_test,149,official,AGENT,QQGroup,UCAS_SCST,204.6,69.9,66.1,68.5,69.9,73.1,59.2,68.5,,,,,
+P3_test,150,official,HUMAN,win-win,Independent,204.2,75.2,60.8,68.2,75.2,53.4,68.2,68.2,,,,,
+P3_test,151,official,HUMAN,Korea_Tiger,Independent researcher,204.2,70.6,63.9,69.7,70.6,55.1,72.7,69.7,,,,,
+P3_test,152,official,HUMAN,MIAO,"Harbin Institute of Technology, Shenzhen",204.1,76.0,62.6,65.5,76.0,58.0,67.3,65.5,,,,,
+P3_test,153,official,HUMAN,dejavu,Independent researcher,204.0,68.2,75.2,60.6,68.2,69.9,80.5,60.6,,,,,
+P3_test,154,official,HUMAN,popo,Independent researcher,203.6,72.6,60.2,70.9,72.6,50.8,69.5,70.9,,,,,
+P3_test,155,official,HUMAN,egan,Independent researcher,203.5,70.9,64.0,68.6,70.9,59.2,68.8,68.6,,,,,
+P3_test,156,official,HUMAN,Open Intelligence Hub,independent researcher,203.4,77.4,57.7,68.3,77.4,45.1,70.4,68.3,,,,,
+P3_test,157,official,HUMAN,asdfasdfss,dfasfasdf,202.8,74.3,65.0,63.5,74.3,62.3,67.7,63.5,,,,,
+P3_test,158,official,HUMAN,LB,Independent researcher,202.8,69.2,61.3,72.3,69.2,51.8,70.7,72.3,,,,,
+P3_test,159,official,HUMAN,Omazili Manbo,Heidelberg University,202.7,73.0,66.2,63.5,73.0,62.3,70.0,63.5,,,,,
+P3_test,160,official,HUMAN,Rapunzel,Australian National University,202.6,73.5,62.7,66.4,73.5,63.3,62.1,66.4,,,,,
+P3_test,161,official,HUMAN,iMak AI Lab,Independent researcher,202.5,75.7,62.2,64.6,75.7,55.7,68.6,64.6,,,,,
+P3_test,162,official,HUMAN,origin of life,dauphine university,202.4,72.2,63.3,66.8,72.2,57.2,69.5,66.8,,,,,
+P3_test,163,official,HUMAN,Luminescent,Hubei University of Economic,202.4,70.1,64.3,68.0,70.1,61.9,66.8,68.0,,,,,
+P3_test,164,official,HUMAN,The Gastronauts,University of Pittsburgh School of Medicine,202.3,77.0,62.6,62.8,77.0,47.9,77.3,62.8,,,,,
+P3_test,165,official,HUMAN,ppxn,KKK,202.0,74.2,61.8,66.0,74.2,52.8,70.9,66.0,,,,,
+P3_test,166,official,AGENT,CUIMC,Columbia University,201.9,70.6,63.8,67.6,70.6,59.0,68.5,67.6,,,,,
+P3_test,167,official,HUMAN,CellWeaver,National Institute of Informatics,201.5,73.6,62.5,65.5,73.6,54.8,70.1,65.5,,,,,
+P3_test,168,official,AGENT,Ling,Wenzhou Medical University,201.2,70.5,59.1,71.7,70.5,48.2,70.1,71.7,,,,,
+P3_test,169,official,AGENT,momo,Independent researcher,201.2,73.5,60.2,67.5,73.5,49.8,70.7,67.5,,,,,
+P3_test,170,official,HUMAN,WitchKraft,Tata consultancy services,200.9,75.1,64.9,60.8,75.1,63.5,66.3,60.8,,,,,
+P3_test,171,official,HUMAN,.test,independent,200.8,71.6,65.0,64.2,71.6,63.2,66.8,64.2,,,,,
+P3_test,172,official,HUMAN,paiflo,Independent researcher,200.7,78.1,69.1,53.5,78.1,69.4,68.7,53.5,,,,,
+P3_test,173,official,HUMAN,kai,independent,200.6,68.6,63.0,68.9,68.6,55.1,71.0,68.9,,,,,
+P3_test,174,official,HUMAN,Doufen,Independent Researcher,200.3,72.3,63.6,64.4,72.3,58.3,69.0,64.4,,,,,
+P3_test,175,official,HUMAN,Xilin,The Chinese University of Hong Kong,199.9,73.6,59.2,67.1,73.6,48.1,70.3,67.1,,,,,
+P3_test,176,official,HUMAN,DDDXY Team,PKD,199.8,72.2,61.0,66.7,72.2,51.2,70.8,66.7,,,,,
+P3_test,177,official,HUMAN,AAII,inde,199.6,72.3,63.4,63.9,72.3,60.4,66.4,63.9,,,,,
+P3_test,178,official,HUMAN,APC_TDC,Independent researcher,199.5,73.3,61.0,65.2,73.3,52.5,69.5,65.2,,,,,
+P3_test,179,official,AGENT,doro,DKFZ,199.5,71.9,63.5,64.1,71.9,58.2,68.8,64.1,,,,,
+P3_test,180,official,AGENT,qingshan,Fujian Agriculture and Forestry University,199.4,73.6,59.3,66.5,73.6,49.1,69.5,66.5,,,,,
+P3_test,181,official,HUMAN,42,Independent researcher,199.4,70.6,56.9,71.9,70.6,48.7,65.2,71.9,,,,,
+P3_test,182,official,HUMAN,望有幸,浙江工商大学,199.4,74.0,61.3,64.0,74.0,54.1,68.5,64.0,,,,,
+P3_test,183,official,HUMAN,aaj,jajj,199.3,72.7,63.0,63.6,72.7,61.8,64.3,63.6,,,,,
+P3_test,184,official,HUMAN,mlml,mulad,199.3,72.6,63.7,63.0,72.6,62.0,65.5,63.0,,,,,
+P3_test,185,official,AGENT,GXYS Team,City University of Hong Kong (Dongguan),199.2,74.0,61.5,63.6,74.0,54.5,68.5,63.6,,,,,
+P3_test,186,official,HUMAN,No free lunch,National Taiwan University,199.0,71.4,58.0,69.6,71.4,44.9,71.2,69.6,,,,,
+P3_test,187,official,AGENT,Sho Okiyama,Aillis,198.7,77.1,59.4,62.3,77.1,50.8,67.9,62.3,,,,,
+P3_test,188,official,AGENT,SynthSystem,University of New South Wales,198.7,70.4,60.1,68.3,70.4,50.7,69.5,68.3,,,,,
+P3_test,189,official,AGENT,SKT BioDynamics,National Taiwan University,198.4,72.1,59.5,66.7,72.1,48.8,70.3,66.7,,,,,
+P3_test,190,official,HUMAN,yuan,Independent researcher,197.6,81.8,38.6,77.1,81.8,77.3,,77.1,,,,,
+P3_test,191,official,HUMAN,Druggable,Independent researcher,197.1,76.8,60.4,59.9,76.8,53.3,67.5,59.9,,,,,
+P3_test,192,official,HUMAN,BBB,Independent researcher,196.7,73.7,65.4,57.6,73.7,59.1,71.7,57.6,,,,,
+P3_test,193,official,HUMAN,teamSamsung,Independent Researcher,196.7,68.1,61.4,67.2,68.1,47.9,74.9,67.2,,,,,
+P3_test,194,official,AGENT,Pipixia,gibh,196.6,68.3,61.6,66.8,68.3,52.5,70.7,66.8,,,,,
+P3_test,195,official,HUMAN,Lc_Bio AILab,"Lc-Bio Technologies (Hangzhou) Co., Ltd.‌‌‌",196.4,76.7,58.2,61.5,76.7,50.2,66.2,61.5,,,,,
+P3_test,196,official,HUMAN,Challenger,Sorbonne University,196.4,75.5,55.4,65.4,75.5,41.3,69.6,65.4,,,,,
+P3_test,197,official,HUMAN,err,Independent researcher,196.0,72.8,61.2,62.0,72.8,51.6,70.8,62.0,,,,,
+P3_test,198,official,HUMAN,aall,Independent researcher,195.9,71.6,62.0,62.3,71.6,54.1,69.9,62.3,,,,,
+P3_test,199,official,AGENT,MorphogenAutomation,Independent Researcher,195.7,68.5,59.1,68.1,68.5,49.2,69.1,68.1,,,,,
+P3_test,200,official,AGENT,Yupeng Tang,Independent researcher,195.3,68.3,60.4,66.6,68.3,49.6,71.2,66.6,,,,,
+P3_test,201,official,AGENT,Latent Relay 2026,Independent researcher,195.3,72.5,64.8,57.9,72.5,61.6,68.0,57.9,,,,,
+P3_test,202,official,HUMAN,D.u.,Independent researcher,195.2,76.7,57.0,61.5,76.7,47.9,66.2,61.5,,,,,
+P3_test,203,official,AGENT,MAGUS.PhAI,China Pharmaceutical University; Nanjing University,195.0,62.0,64.6,68.3,62.0,57.5,71.8,68.3,,,,,
+P3_test,204,official,HUMAN,Composition,Independent researcher,194.7,70.0,64.8,60.0,70.0,56.0,73.5,60.0,,,,,
+P3_test,205,official,HUMAN,key,Independent researcher,194.6,76.3,57.3,61.1,76.3,48.4,66.1,61.1,,,,,
+P3_test,206,official,HUMAN,DanaRaphael Team,THU,194.4,72.1,61.0,61.3,72.1,51.3,70.8,61.3,,,,,
+P3_test,207,official,HUMAN,bestMETHOD,ucas,194.2,77.4,56.0,60.8,77.4,40.8,71.2,60.8,,,,,
+P3_test,208,official,HUMAN,PKU,PKU,194.2,81.2,38.8,74.2,81.2,,77.7,74.2,,,,,
+P3_test,209,official,HUMAN,jileelab,Soongsil University,193.5,70.5,57.2,65.7,70.5,48.4,66.1,65.7,,,,,
+P3_test,210,official,HUMAN,DPath,NYU Langone,193.3,68.8,59.3,65.3,68.8,48.5,70.0,65.3,,,,,
+P3_test,211,official,HUMAN,Bioelpis,Chinese Academy of Sciences,193.2,72.8,60.9,59.6,72.8,51.1,70.7,59.6,,,,,
+P3_test,212,official,HUMAN,Heisenberg,LinGang Lab,193.2,71.1,62.9,59.3,71.1,50.8,74.9,59.3,,,,,
+P3_test,213,official,HUMAN,beeeseee,beseg,193.2,70.9,60.5,61.8,70.9,56.4,64.6,61.8,,,,,
+P3_test,214,official,HUMAN,PKU_CarlLab,PKU,192.7,71.0,59.6,62.1,71.0,49.2,70.0,62.1,,,,,
+P3_test,215,official,HUMAN,Cell2Organ,Tsinghua University,192.7,72.9,58.3,61.4,72.9,49.5,67.1,61.4,,,,,
+P3_test,216,official,HUMAN,Sparrow,UPT,192.1,74.5,68.0,49.6,74.5,68.9,67.1,49.6,,,,,
+P3_test,217,official,HUMAN,NeonMarmalade,Independent researcher,191.7,69.6,60.0,62.1,69.6,50.3,69.7,62.1,,,,,
+P3_test,218,official,AGENT,AutoBio,UC Berkeley,191.4,72.6,60.5,58.3,72.6,51.8,69.2,58.3,,,,,
+P3_test,219,official,HUMAN,Haiku,Independent researcher,191.2,72.2,58.7,60.4,72.2,52.0,65.4,60.4,,,,,
+P3_test,220,official,HUMAN,VCDesign,UM,191.2,74.5,59.0,57.7,74.5,48.5,69.6,57.7,,,,,
+P3_test,221,official,AGENT,KB,Korea Biofoundry,191.2,71.8,60.3,59.1,71.8,51.2,69.4,59.1,,,,,
+P3_test,222,official,HUMAN,腾小腾,[contact removed],191.2,73.3,64.3,53.6,73.3,61.8,66.9,53.6,,,,,
+P3_test,223,official,HUMAN,angel,freelancer,191.2,70.2,57.9,63.1,70.2,49.6,66.1,63.1,,,,,
+P3_test,224,official,HUMAN,Six Horse,"Academy of Mathematics and Systems Science, CAS",191.2,70.3,59.3,61.5,70.3,49.2,69.5,61.5,,,,,
+P3_test,225,official,HUMAN,YH-TMU,Taipei Medical University,191.1,76.6,60.0,54.6,76.6,51.6,68.4,54.6,,,,,
+P3_test,226,official,HUMAN,S2WISH,Independent researcher,190.7,72.4,58.4,59.9,72.4,50.2,66.7,59.9,,,,,
+P3_test,227,official,AGENT,OxIDEA,Independent researcher,190.7,72.2,58.0,60.5,72.2,51.4,64.5,60.5,,,,,
+P3_test,228,official,HUMAN,Virbo,Independent researcher,190.6,82.8,33.7,74.1,82.8,67.4,,74.1,,,,,
+P3_test,229,official,HUMAN,GoodBoy,Independent researcher,190.5,73.9,61.0,55.7,73.9,51.2,70.8,55.7,,,,,
+P3_test,230,official,HUMAN,Waypoint,Monash,190.4,79.0,37.2,74.2,79.0,,74.5,74.2,,,,,
+P3_test,231,official,HUMAN,LAB,The Chinese University of Hong Kong,190.3,76.6,54.3,59.4,76.6,44.0,64.6,59.4,,,,,
+P3_test,232,official,HUMAN,orangedog,华东理工大学,190.2,68.5,56.9,64.7,68.5,48.5,65.3,64.7,,,,,
+P3_test,233,official,HUMAN,opendde,Independent researcher,189.9,79.1,37.2,73.6,79.1,74.4,,73.6,,,,,
+P3_test,234,official,AGENT,YB-Salvectors,Shaoxing Salvectors Biotechnology LTD,189.7,63.4,62.8,63.5,63.4,52.0,73.5,63.5,,,,,
+P3_test,235,official,AGENT,bingo,Independent researcher,189.6,74.4,59.5,55.7,74.4,48.1,70.9,55.7,,,,,
+P3_test,236,official,AGENT,ryanleeai,Independent,189.3,68.7,57.7,63.0,68.7,49.2,66.2,63.0,,,,,
+P3_test,237,official,HUMAN,DeepDev,Inner Mongolia University,189.3,70.0,58.8,60.5,70.0,49.7,67.9,60.5,,,,,
+P3_test,238,official,AGENT,Yan Su,Independent researcher,189.2,71.4,56.3,61.5,71.4,45.3,67.4,61.5,,,,,
+P3_test,239,official,HUMAN,MorphoGenesis,Independent researcher,189.2,73.1,59.2,57.0,73.1,47.6,70.7,57.0,,,,,
+P3_test,240,official,HUMAN,4224,UCSD,189.1,69.1,59.3,60.7,69.1,53.4,65.2,60.7,,,,,
+P3_test,241,official,HUMAN,4200,NYU,189.1,69.1,59.3,60.7,69.1,53.4,65.2,60.7,,,,,
+P3_test,242,official,AGENT,Rui Codex,Independent researcher,189.1,66.8,57.1,65.3,66.8,45.6,68.5,65.3,,,,,
+P3_test,243,official,AGENT,GenMI,Mohamed bin Zayed University of Artificial Intelligence,189.0,73.4,62.8,52.9,73.4,54.8,70.7,52.9,,,,,
+P3_test,244,official,HUMAN,Kannappan,Independent researcher,188.8,69.4,58.6,60.8,69.4,48.6,68.6,60.8,,,,,
+P3_test,245,official,HUMAN,asdfasfd as,asdfasdfa,188.7,73.5,65.0,50.2,73.5,62.5,67.6,50.2,,,,,
+P3_test,246,official,AGENT,VEmbryo-Agent,Beihang University,188.7,70.0,56.7,62.0,70.0,47.1,66.4,62.0,,,,,
+P3_test,247,official,HUMAN,niulai,HIT,188.5,72.4,61.5,54.6,72.4,48.4,74.6,54.6,,,,,
+P3_test,248,official,AGENT,Filipp,Independent researcher,188.4,76.3,63.6,48.5,76.3,56.6,70.6,48.5,,,,,
+P3_test,249,official,HUMAN,AmadeusBio,Independent researcher,188.3,71.8,56.2,60.2,71.8,44.2,68.3,60.2,,,,,
+P3_test,250,official,HUMAN,Naazimsnh02,Independent researcher,187.7,72.8,64.1,50.7,72.8,60.6,67.7,50.7,,,,,
+P3_test,251,official,HUMAN,Omikos,Universidad Ricardo Palma,187.5,69.9,54.0,63.6,69.9,49.1,58.8,63.6,,,,,
+P3_test,252,official,AGENT,chris_vas,Independent researcher,187.2,75.0,58.5,53.6,75.0,48.7,68.3,53.6,,,,,
+P3_test,253,official,HUMAN,Embryo-Winner,Independent researcher,187.0,59.9,62.1,64.9,59.9,58.5,65.8,64.9,,,,,
+P3_test,254,official,HUMAN,Garden of sinners,Chinese University of HongKong,186.9,71.2,55.7,60.0,71.2,50.1,61.4,60.0,,,,,
+P3_test,255,official,HUMAN,kkkkk,独立研究者,186.8,77.7,35.9,73.2,77.7,71.7,,73.2,,,,,
+P3_test,256,official,HUMAN,yang,ZiYor,186.8,72.5,60.1,54.2,72.5,50.6,69.6,54.2,,,,,
+P3_test,257,official,HUMAN,gold coast king,Independent Researcher,186.6,76.9,34.8,74.9,76.9,,69.6,74.9,,,,,
+P3_test,258,official,HUMAN,High,The Chinese University of Hong Kong,186.4,69.1,56.6,60.7,69.1,48.0,65.2,60.7,,,,,
+P3_test,259,official,HUMAN,AndroidOS,Independent researcher,186.4,78.8,33.2,74.4,78.8,66.3,,74.4,,,,,
+P3_test,260,official,HUMAN,Uncertainty,independent reseacher,186.1,64.7,58.1,63.3,64.7,48.1,68.1,63.3,,,,,
+P3_test,261,official,HUMAN,angrybird,Independent researcher,185.7,77.5,33.4,74.8,77.5,66.8,,74.8,,,,,
+P3_test,262,official,HUMAN,KKKWeb2,Independent researcher,185.4,79.1,31.9,74.4,79.1,63.9,,74.4,,,,,
+P3_test,263,official,AGENT,Second Heart Field,Independent Researcher,185.4,71.1,55.9,58.4,71.1,48.4,63.4,58.4,,,,,
+P3_test,264,official,HUMAN,VelvetThunder,Independent researcher,185.3,69.6,60.5,55.2,69.6,50.3,70.8,55.2,,,,,
+P3_test,265,official,HUMAN,GISL,Columbia University,185.2,75.8,60.8,48.7,75.8,54.4,67.1,48.7,,,,,
+P3_test,266,official,HUMAN,OkidokiNTU,National Taiwan University,185.2,73.4,60.6,51.2,73.4,49.3,71.9,51.2,,,,,
+P3_test,267,official,HUMAN,Xanxy,Independent researcher,185.0,70.5,59.0,55.5,70.5,48.6,69.5,55.5,,,,,
+P3_test,268,official,HUMAN,one wispra,University of Chinese Academy of Sciences,184.9,73.4,57.9,53.7,73.4,49.0,66.7,53.7,,,,,
+P3_test,269,official,AGENT,DataHead,University of Iowa,184.9,68.8,58.0,58.0,68.8,49.4,66.7,58.0,,,,,
+P3_test,270,official,HUMAN,yeyedaw,zwy,184.9,76.6,35.9,72.4,76.6,71.7,,72.4,,,,,
+P3_test,271,official,HUMAN,Bio_NUDT,National University of Defense Technology,184.7,69.9,59.3,55.5,69.9,49.1,69.5,55.5,,,,,
+P3_test,272,official,HUMAN,neikun,Independent researcher,184.5,72.9,54.5,57.1,72.9,47.5,61.5,57.1,,,,,
+P3_test,273,official,AGENT,445researchers,Independent researcher,184.4,71.3,63.2,49.9,71.3,54.5,71.9,49.9,,,,,
+P3_test,274,official,HUMAN,eins,Independent researcher,184.3,68.8,56.1,59.4,68.8,42.4,69.9,59.4,,,,,
+P3_test,275,official,HUMAN,Cloud‑IntelliPharm,Yunnan Normal University,184.1,76.2,57.1,50.8,76.2,47.9,66.3,50.8,,,,,
+P3_test,276,official,HUMAN,The first,ZiYor,184.1,72.8,60.3,51.0,72.8,51.0,69.6,51.0,,,,,
+P3_test,277,official,HUMAN,EmbryoForge,GUANGZHOU MEDICAL UNIVERSITY,184.0,75.4,58.7,50.0,75.4,47.8,69.5,50.0,,,,,
+P3_test,278,official,HUMAN,kkdd2026,Independent researcher,183.9,77.9,33.1,72.8,77.9,66.2,,72.8,,,,,
+P3_test,279,official,HUMAN,human1,Independent researcher,183.9,67.0,40.0,76.8,67.0,,80.0,76.8,,,,,
+P3_test,280,official,AGENT,Ablation,Irvine Valley College,183.8,73.1,60.0,50.7,73.1,50.9,69.1,50.7,,,,,
+P3_test,281,official,HUMAN,Zhou,Fudan University,183.7,69.2,64.9,49.6,69.2,60.6,69.1,49.6,,,,,
+P3_test,282,official,HUMAN,W,Independent researcher,183.4,69.3,56.5,57.6,69.3,47.8,65.1,57.6,,,,,
+P3_test,283,official,HUMAN,NIAS - UFV,Federal University of Viçosa,183.3,68.9,60.4,54.0,68.9,50.9,69.9,54.0,,,,,
+P3_test,284,official,HUMAN,Biological Research Intelligence,Independent researcher,183.3,74.7,54.3,54.3,74.7,41.0,67.5,54.3,,,,,
+P3_test,285,official,HUMAN,yigubigu,Independent researcher,183.0,77.1,31.7,74.2,77.1,63.4,,74.2,,,,,
+P3_test,286,official,HUMAN,RadiatorSprings,Independent researcher,182.9,70.4,50.6,62.0,70.4,34.1,67.1,62.0,,,,,
+P3_test,287,official,HUMAN,Team K,Independent researcher,182.9,71.1,64.6,47.1,71.1,62.8,66.4,47.1,,,,,
+P3_test,288,official,HUMAN,batman,Independent researcher,182.8,81.3,32.2,69.3,81.3,64.4,,69.3,,,,,
+P3_test,289,official,HUMAN,hagaha,independent researcher,182.7,75.3,32.6,74.7,75.3,65.3,,74.7,,,,,
+P3_test,290,official,HUMAN,AJK,Independent Researcher,182.0,66.9,65.7,49.5,66.9,61.5,69.8,49.5,,,,,
+P3_test,291,official,HUMAN,khj1222,Independent researcher,181.9,69.4,63.7,48.8,69.4,59.5,67.9,48.8,,,,,
+P3_test,292,official,HUMAN,ZiYor,ZiYor,181.9,68.1,58.9,54.9,68.1,48.0,69.7,54.9,,,,,
+P3_test,293,official,HUMAN,"Zhang,Ting-He",SCUT,181.8,72.1,58.0,51.8,72.1,46.7,69.2,51.8,,,,,
+P3_test,294,official,HUMAN,Flying Dutchman,Independent researcher,181.6,71.2,60.2,50.2,71.2,49.6,70.7,50.2,,,,,
+P3_test,295,official,AGENT,dzchen,中国科学院广州生物医药与健康研究院,181.6,56.8,57.8,67.0,56.8,52.8,62.7,67.0,,,,,
+P3_test,296,official,AGENT,Wallis,Independent researcher,181.3,70.8,62.6,47.9,70.8,55.7,69.4,47.9,,,,,
+P3_test,297,official,HUMAN,CatayaZ,Cataya Bio,181.0,66.4,56.5,58.2,66.4,46.3,66.8,58.2,,,,,
+P3_test,298,official,AGENT,agent-team,The ohio state university,180.9,68.2,58.6,54.2,68.2,50.2,66.9,54.2,,,,,
+P3_test,299,official,HUMAN,New AutumnForestin,GDUFE,180.6,74.9,57.6,48.1,74.9,47.5,67.7,48.1,,,,,
+P3_test,300,official,HUMAN,NTU gogogo,Nanyang Techonological University,180.4,69.6,59.0,51.9,69.6,49.6,68.3,51.9,,,,,
+P3_test,301,official,HUMAN,capable cat（能干猫）,Jilin University,180.4,71.1,58.9,50.4,71.1,48.5,69.2,50.4,,,,,
+P3_test,302,official,HUMAN,Ye Lab,The Hong Kong Polytechnic University,180.4,70.3,54.7,55.4,70.3,49.4,60.0,55.4,,,,,
+P3_test,303,official,HUMAN,GaoKuo,Gaokuo,180.1,72.5,55.8,51.8,72.5,47.0,64.7,51.8,,,,,
+P3_test,304,official,AGENT,Sophie555,Independent researcher,180.0,69.7,58.7,51.6,69.7,50.1,67.2,51.6,,,,,
+P3_test,305,official,HUMAN,Twisters,National Institute of Technology Karnataka,179.5,67.3,60.7,51.5,67.3,51.7,69.7,51.5,,,,,
+P3_test,306,official,HUMAN,revolvere,Carnegie Mellon University,179.1,74.7,55.5,48.9,74.7,41.0,70.0,48.9,,,,,
+P3_test,307,official,HUMAN,SLYZ,Independent researcher,179.0,72.9,57.9,48.3,72.9,48.2,67.6,48.3,,,,,
+P3_test,308,official,HUMAN,OutOfMemory,LuxCarta Technology,178.8,72.1,60.0,46.7,72.1,48.8,71.3,46.7,,,,,
+P3_test,309,official,HUMAN,V-Fate,The Chinese University of Hong Kong，Shenzhen,178.6,60.2,57.5,60.9,60.2,47.2,67.8,60.9,,,,,
+P3_test,310,official,AGENT,Desheng BioAgents,Peking University International Hospital,178.5,69.7,56.8,52.0,69.7,48.3,65.3,52.0,,,,,
+P3_test,311,official,HUMAN,Geneen,Independent researcher,178.0,69.5,59.6,49.0,69.5,48.5,70.6,49.0,,,,,
+P3_test,312,official,AGENT,BoilerCell,Independent researcher,177.8,68.0,56.8,53.1,68.0,43.5,70.0,53.1,,,,,
+P3_test,313,official,HUMAN,EmbryoFlow,Fudan University,177.4,66.8,57.9,52.8,66.8,49.8,66.0,52.8,,,,,
+P3_test,314,official,HUMAN,ar_1,Independent researcher,177.4,66.6,56.9,53.9,66.6,43.9,69.9,53.9,,,,,
+P3_test,315,official,AGENT,agent_team,Yale,176.7,69.2,54.5,53.0,69.2,39.3,69.7,53.0,,,,,
+P3_test,316,official,AGENT,rpinho,Independent researcher,176.5,61.9,59.2,55.3,61.9,49.1,69.4,55.3,,,,,
+P3_test,317,official,HUMAN,Physical Fossil,Shanghai Medical College of Fudan University,176.1,63.0,62.8,50.3,63.0,55.6,70.0,50.3,,,,,
+P3_test,318,official,AGENT,blackemberlabs,independent researcher,175.9,65.3,57.0,53.6,65.3,42.8,71.2,53.6,,,,,
+P3_test,319,official,HUMAN,XYZ,Shanghai Academy of Artificial Intelligence for Science / Fudan University,175.9,67.4,56.8,51.6,67.4,47.6,66.0,51.6,,,,,
+P3_test,320,official,HUMAN,Mercury,self,175.7,61.8,61.6,52.3,61.8,53.9,69.3,52.3,,,,,
+P3_test,321,official,AGENT,ViewsEngineer,独立研究者,175.5,67.5,55.8,52.3,67.5,43.2,68.3,52.3,,,,,
+P3_test,322,official,HUMAN,Magic Cell,Shenzhen University,175.3,75.3,31.9,68.1,75.3,63.8,,68.1,,,,,
+P3_test,323,official,AGENT,Avinash,Independent researcher,174.9,68.3,56.3,50.3,68.3,49.3,63.3,50.3,,,,,
+P3_test,324,official,AGENT,Star,Independent researcher,174.4,58.6,46.9,68.9,58.6,34.6,59.1,68.9,,,,,
+P3_test,325,official,HUMAN,the mice,Indep.,174.1,74.5,34.0,65.6,74.5,68.1,,65.6,,,,,
+P3_test,326,official,HUMAN,why,Independent researcher,173.1,65.5,56.8,50.8,65.5,45.4,68.2,50.8,,,,,
+P3_test,327,official,HUMAN,qianyi yang,Independent researcher,172.9,69.9,33.1,69.9,69.9,,66.2,69.9,,,,,
+P3_test,328,official,HUMAN,sddsfsf,affaaffasgsg,172.6,74.7,34.6,63.3,74.7,,69.2,63.3,,,,,
+P3_test,329,official,HUMAN,BioDawg,University of Macau,172.1,67.9,54.4,49.8,67.9,46.4,62.4,49.8,,,,,
+P3_test,330,official,AGENT,STU,本科生,172.0,50.7,60.5,60.9,50.7,49.6,71.4,60.9,,,,,
+P3_test,331,official,HUMAN,Teot,IOCAS,171.6,57.9,55.3,58.4,57.9,48.9,61.6,58.4,,,,,
+P3_test,332,official,HUMAN,yess,independent,171.6,77.5,23.2,70.9,77.5,46.4,,70.9,,,,,
+P3_test,333,official,HUMAN,Nachbild,Independent researcher,171.3,67.2,52.9,51.1,67.2,36.9,69.0,51.1,,,,,
+P3_test,334,official,HUMAN,DISCOVER BUILDER,Independent researcher,170.8,79.1,34.5,57.2,79.1,,69.1,57.2,,,,,
+P3_test,335,official,HUMAN,Freg June,Independent researcher,170.8,70.3,52.8,47.7,70.3,37.0,68.7,47.7,,,,,
+P3_test,336,official,HUMAN,Brahma,Independent researcher,170.5,69.4,50.5,50.6,69.4,46.7,54.3,50.6,,,,,
+P3_test,337,official,AGENT,jinsu.build,Independent researcher,170.4,62.0,59.4,48.9,62.0,49.3,69.5,48.9,,,,,
+P3_test,338,official,HUMAN,Dhdh,Yshs,170.2,74.5,32.1,63.7,74.5,,64.1,63.7,,,,,
+P3_test,339,official,HUMAN,zcz,Fudan University,169.2,60.5,54.9,53.9,60.5,45.8,64.0,53.9,,,,,
+P3_test,340,official,HUMAN,sctfm,"State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications, Beijing",169.1,60.2,58.6,50.4,60.2,47.7,69.4,50.4,,,,,
+P3_test,341,official,HUMAN,Glenn Quagmire,Independent researcher,168.9,59.2,59.7,50.0,59.2,49.0,70.4,50.0,,,,,
+P3_test,342,official,HUMAN,Iiu,Jjjs,168.7,73.5,34.9,60.3,73.5,,69.8,60.3,,,,,
+P3_test,343,official,HUMAN,asdas,asdsdasd,168.2,73.8,30.6,63.8,73.8,61.2,,63.8,,,,,
+P3_test,344,official,HUMAN,Nine Realm Moon,Sun Yat-sen University,166.3,52.2,53.9,60.2,52.2,46.6,61.3,60.2,,,,,
+P3_test,345,official,HUMAN,The Inventors of the Zipper,Independent Researcher,164.4,57.7,58.4,48.3,57.7,53.7,63.1,48.3,,,,,
+P3_test,346,official,HUMAN,tu,independent,163.7,77.8,24.7,61.3,77.8,49.4,,61.3,,,,,
+P3_test,347,official,HUMAN,KrustyKrab,Independent researcher,163.1,50.2,58.3,54.6,50.2,48.5,68.1,54.6,,,,,
+P3_test,348,official,HUMAN,teamred,Independent,163.1,83.9,79.1,,83.9,77.3,80.9,,,,,,
+P3_test,349,official,AGENT,Kinnu,Independent researcher,162.7,48.6,59.0,55.1,48.6,51.3,66.7,55.1,,,,,
+P3_test,350,official,AGENT,biooo,Independent researcher,161.6,82.4,79.3,,82.4,76.8,81.7,,,,,,
+P3_test,351,official,HUMAN,PPeter,MIT,161.6,82.2,79.4,,82.2,77.4,81.4,,,,,,
+P3_test,352,official,HUMAN,Guava,Independent researcher,160.6,81.6,78.9,,81.6,76.6,81.3,,,,,,
+P3_test,353,official,HUMAN,yan,independent,160.4,78.0,25.0,57.4,78.0,50.0,,57.4,,,,,
+P3_test,354,official,HUMAN,shenzhenu,Independent researcher,159.1,81.8,,77.3,81.8,,,77.3,,,,,
+P3_test,355,official,HUMAN,sleepyfrog,THU,159.1,,79.6,79.5,,77.8,81.3,79.5,,,,,
+P3_test,356,official,AGENT,coralfinch47,Independent researcher,159.1,51.0,56.6,51.4,51.0,50.2,63.0,51.4,,,,,
+P3_test,357,official,HUMAN,Bru,Beijing Academy of Artificial Intelligence,155.6,,78.3,77.3,,75.3,81.4,77.3,,,,,
+P3_test,358,official,HUMAN,sdfwefwef,Independent researcher,155.3,81.3,,74.1,81.3,,,74.1,,,,,
+P3_test,359,official,HUMAN,FATE,Independent researcher,154.7,,78.1,76.7,,75.1,81.0,76.7,,,,,
+P3_test,360,official,HUMAN,LengthLog,CMU,154.0,76.6,77.4,,76.6,74.8,80.0,,,,,,
+P3_test,361,official,HUMAN,ADAD8999,Yale,153.6,79.5,74.1,,79.5,68.8,79.5,,,,,,
+P3_test,362,official,HUMAN,fishMan2,Independent researcher,153.6,79.1,,74.4,79.1,,,74.4,,,,,
+P3_test,363,official,HUMAN,aaakiu,Independent researcher,153.4,79.2,,74.2,79.2,,,74.2,,,,,
+P3_test,364,official,AGENT,Sameer M.,Independent Researcher,153.1,80.9,72.2,,80.9,65.3,79.2,,,,,,
+P3_test,365,official,HUMAN,Ollld312,Independent researcher,152.7,78.3,,74.4,78.3,,,74.4,,,,,
+P3_test,366,official,HUMAN,smy,fudan university,152.2,62.6,27.7,62.0,62.6,55.3,,62.0,,,,,
+P3_test,367,official,HUMAN,TomCatJ,Independent researcher,151.9,74.8,77.1,,74.8,74.5,79.7,,,,,,
+P3_test,368,official,HUMAN,XY,Independent researcher,150.0,48.0,48.0,54.0,48.0,48.9,47.1,54.0,,,,,
+P3_test,369,official,HUMAN,PPPXXXDDD,UCLA,148.9,79.1,69.9,,79.1,65.6,74.1,,,,,,
+P3_test,370,official,HUMAN,KKKitty123,TBSU,148.9,,74.5,74.5,,69.3,79.6,74.5,,,,,
+P3_test,371,official,AGENT,Embryo Autopilot,Independent researcher,148.5,67.4,30.7,50.4,67.4,,61.4,50.4,,,,,
+P3_test,372,official,HUMAN,aa,Independent researcher,148.2,78.7,69.5,,78.7,71.2,67.8,,,,,,
+P3_test,373,official,HUMAN,timmy,independent,147.2,77.9,25.4,44.0,77.9,50.7,,44.0,,,,,
+P3_test,374,official,HUMAN,guolicheng,fudan university,145.4,60.7,33.1,51.6,60.7,66.3,,51.6,,,,,
+P3_test,375,official,HUMAN,sdafad,sdfa,144.6,,74.5,70.1,,72.7,76.3,70.1,,,,,
+P3_test,376,official,HUMAN,HappyEveryday,Independent researcher,143.8,,71.3,72.4,,72.3,70.3,72.4,,,,,
+P3_test,377,official,HUMAN,Big Water Theory,Monash University,142.0,,69.6,72.3,,65.3,74.0,72.3,,,,,
+P3_test,378,official,HUMAN,BLG,Independent researcher,142.0,77.5,64.5,,77.5,57.9,71.1,,,,,,
+P3_test,379,official,HUMAN,JJJ,Independent,141.5,,72.3,69.2,,66.9,77.7,69.2,,,,,
+P3_test,380,official,HUMAN,123go,Shenzhen University,140.4,,70.1,70.4,,71.7,68.4,70.4,,,,,
+P3_test,381,official,HUMAN,z2,Griffith University,139.9,74.1,65.8,,74.1,62.1,69.4,,,,,,
+P3_test,382,official,HUMAN,kunkun,Independent researcher,139.7,,70.6,69.2,,64.8,76.4,69.2,,,,,
+P3_test,383,official,HUMAN,Rachel lin,Independent researcher,139.5,,67.0,72.5,,65.8,68.3,72.5,,,,,
+P3_test,384,official,HUMAN,bibo_Bo,Independent researcher,138.5,69.2,69.4,,69.2,66.3,72.4,,,,,,
+P3_test,385,official,HUMAN,sist,SIST,138.0,,68.0,70.0,,66.4,69.5,70.0,,,,,
+P3_test,386,official,HUMAN,PPP,Independent researcher,136.7,62.1,25.8,48.9,62.1,51.5,,48.9,,,,,
+P3_test,387,official,HUMAN,sdgsg,sgdfgsfdgsfd,136.4,74.2,,62.2,74.2,,,62.2,,,,,
+P3_test,388,official,HUMAN,哈哈哈,Independent researcher,136.3,67.1,69.1,,67.1,70.5,67.8,,,,,,
+P3_test,389,official,HUMAN,yuhan cao,Independent researcher,132.1,72.7,59.4,,72.7,50.8,68.0,,,,,,
+P3_test,390,official,HUMAN,yuxin zhao,Independent researcher,131.3,,66.3,65.0,,64.3,68.3,65.0,,,,,
+P3_test,391,official,HUMAN,Yangs,Independent researcher,131.0,72.7,,58.3,72.7,,,58.3,,,,,
+P3_test,392,official,HUMAN,Fly-Med,Independent researcher,130.5,,62.2,68.3,,57.1,67.4,68.3,,,,,
+P3_test,393,official,HUMAN,[],independent,130.0,71.6,,58.3,71.6,,,58.3,,,,,
+P3_test,394,official,AGENT,yu,Independent researcher,129.2,,59.8,69.3,,49.2,70.5,69.3,,,,,
+P3_test,395,official,AGENT,Sdumars,shandong university,127.5,68.0,59.5,,68.0,49.4,69.7,,,,,,
+P3_test,396,official,HUMAN,my_team,SAIS,127.1,,64.5,62.6,,56.2,72.7,62.6,,,,,
+P3_test,397,official,HUMAN,SUSTecher,SUSTech,126.8,68.2,,58.6,68.2,,,58.6,,,,,
+P3_test,398,official,HUMAN,SWJTUer,Southwest Jiaotong University,125.5,56.6,,68.9,56.6,,,68.9,,,,,
+P3_test,399,official,HUMAN,Cell Fate Psychic,McGill University,125.4,65.9,59.5,,65.9,49.5,69.6,,,,,,
+P3_test,400,official,HUMAN,Apex78924,Independent researcher,122.6,82.5,40.1,,82.5,,80.2,,,,,,
+P3_test,401,official,HUMAN,Niche,Independent researcher,120.0,50.6,26.0,43.4,50.6,21.7,30.3,43.4,,,,,
+P3_test,402,official,HUMAN,Team HKUST,Independent researcher,119.4,79.4,40.0,,79.4,,79.9,,,,,,
+P3_test,403,official,HUMAN,Eric_SH,Independent researcher,116.1,79.9,36.3,,79.9,,72.5,,,,,,
+P3_test,404,official,HUMAN,harbor5071,Independent researcher,116.1,,40.5,75.6,,,80.9,75.6,,,,,
+P3_test,405,official,HUMAN,uhh,independent researcher,115.7,80.0,35.7,,80.0,,71.4,,,,,,
+P3_test,406,official,HUMAN,ANT-A,Independent researcher,115.5,78.6,36.8,,78.6,,73.7,,,,,,
+P3_test,407,official,HUMAN,TeamNeverGiveUp,Independent researcher,115.4,79.4,36.0,,79.4,,72.0,,,,,,
+P3_test,408,official,HUMAN,Park,Independent researcher,115.0,79.2,35.8,,79.2,,71.6,,,,,,
+P3_test,409,official,HUMAN,1112,independent researcher,114.8,77.2,37.7,,77.2,,75.3,,,,,,
+P3_test,410,official,HUMAN,Xiiii,Independent researcher,114.8,79.1,35.7,,79.1,,71.4,,,,,,
+P3_test,411,official,HUMAN,Ahmet Kaya,Independent researcher,114.2,77.7,36.6,,77.7,,73.2,,,,,,
+P3_test,412,official,HUMAN,HerHer2,Yale,113.7,76.8,36.8,,76.8,73.6,,,,,,,
+P3_test,413,official,HUMAN,WuXi_King,Independent researcher,113.1,77.5,35.5,,77.5,,71.1,,,,,,
+P3_test,414,official,HUMAN,ChessWebTV,CMU,112.6,76.7,35.9,,76.7,71.8,,,,,,,
+P3_test,415,official,HUMAN,Team_Test,Independent researcher,112.4,77.1,35.3,,77.1,,70.6,,,,,,
+P3_test,416,official,HUMAN,AllinAllin,UCLA,112.4,79.2,33.2,,79.2,66.3,,,,,,,
+P3_test,417,official,HUMAN,KKDALP,MIT,111.6,80.1,31.5,,80.1,63.0,,,,,,,
+P3_test,418,official,HUMAN,"I can ,so I up",Independent researcher,111.0,,37.3,73.7,,74.6,,73.7,,,,,
+P3_test,419,official,HUMAN,kunkun2,Independent researcher,110.4,,38.5,71.9,,,77.0,71.9,,,,,
+P3_test,420,official,HUMAN,daniel fischer,Independent researcher,110.0,,38.3,71.7,,,76.6,71.7,,,,,
+P3_test,421,official,HUMAN,IceBergKKK,CMU,109.2,,40.1,69.2,,,80.1,69.2,,,,,
+P3_test,422,official,HUMAN,EvanRoosevelt Team,PKD,108.9,79.1,29.7,,79.1,59.5,,,,,,,
+P3_test,423,official,HUMAN,wenxin qiao,Independent researcher,106.9,,35.4,71.5,,,70.8,71.5,,,,,
+P3_test,424,official,HUMAN,jsper-delta,Independent researcher,106.8,,37.3,69.5,,74.5,,69.5,,,,,
+P3_test,425,official,HUMAN,lian chen,Independent researcher,106.5,,33.9,72.6,,,67.7,72.6,,,,,
+P3_test,426,official,HUMAN,ttA,Independent,105.6,76.5,29.1,,76.5,58.1,,,,,,,
+P3_test,427,official,HUMAN,POOP,Independent researcher,105.1,,31.6,73.4,,63.3,,73.4,,,,,
+P3_test,428,official,HUMAN,1234,Independent researcher,104.8,72.3,32.6,,72.3,65.1,,,,,,,
+P3_test,429,official,HUMAN,self,Independent researcher,104.8,,34.5,70.3,,,69.0,70.3,,,,,
+P3_test,430,official,HUMAN,Shinsekai,Independent researcher,104.1,70.0,34.1,,70.0,,68.2,,,,,,
+P3_test,431,official,HUMAN,RoadSide,Inner Mongolia University,103.7,69.6,34.1,,69.6,,68.2,,,,,,
+P3_test,432,official,HUMAN,XIAOMI_YellowImage,independent researcher,103.7,68.1,35.6,,68.1,71.2,,,,,,,
+P3_test,433,official,HUMAN,marcus reed,Independent researcher,103.3,,33.5,69.8,,,67.0,69.8,,,,,
+P3_test,434,official,HUMAN,nanu,clauder,103.3,,33.8,69.5,,,67.5,69.5,,,,,
+P3_test,435,official,HUMAN,sxjm,independent researcher,103.2,,34.7,68.5,,,69.5,68.5,,,,,
+P3_test,436,official,HUMAN,Rishav,IIT Delhi,101.4,68.1,33.3,,68.1,66.6,,,,,,,
+P3_test,437,official,HUMAN,Elayne,Independent researcher,99.7,,34.4,65.3,,,68.9,65.3,,,,,
+P3_test,438,official,HUMAN,Jinshanshan,Independent researcher,96.9,,28.6,68.2,,57.3,,68.2,,,,,
+P3_test,439,official,HUMAN,doudou,UCAS,96.3,,28.9,67.4,,57.8,,67.4,,,,,
+P3_test,440,official,HUMAN,dora,Independent researcher,94.8,,26.4,68.3,,52.8,,68.3,,,,,
+P3_test,441,official,HUMAN,？？？,Independent researcher,94.1,,28.7,65.4,,57.5,,65.4,,,,,
+P3_test,442,official,HUMAN,lpc,Independent researcher,85.3,,27.3,58.0,,54.6,,58.0,,,,,
+P3_test,443,official,HUMAN,哈吉米大魔王,Independent researcher,82.3,82.3,,,82.3,,,,,,,,
+P3_test,444,official,HUMAN,sdffs,Independent researcher,82.0,82.0,,,82.0,,,,,,,,
+P3_test,445,official,HUMAN,dev11team,Independent researcher,81.9,81.9,,,81.9,,,,,,,,
+P3_test,446,official,HUMAN,GoodCell,IIE,81.7,81.7,,,81.7,,,,,,,,
+P3_test,447,official,HUMAN,whynot,asdjfjoaiue,81.7,81.7,,,81.7,,,,,,,,
+P3_test,448,official,HUMAN,Arrimy,Independent researcher,81.6,81.6,,,81.6,,,,,,,,
+P3_test,449,official,AGENT,cc,Independent researcher,80.6,80.6,,,80.6,,,,,,,,
+P3_test,450,official,HUMAN,zhang,independent,77.9,77.9,,,77.9,,,,,,,,
+P3_test,451,official,HUMAN,hory,hory,77.6,,,77.6,,,,77.6,,,,,
+P3_test,452,official,HUMAN,zzz_z,zzz,77.2,,28.6,48.7,,57.1,,48.7,,,,,
+P3_test,453,official,HUMAN,luck,independent,76.9,76.9,,,76.9,,,,,,,,
+P3_test,454,official,HUMAN,Brn_u,independent,76.8,,,76.8,,,,76.8,,,,,
+P3_test,455,official,HUMAN,stakmontgo,stakmontgo,76.2,,,76.2,,,,76.2,,,,,
+P3_test,456,official,HUMAN,Hanzlik Gromley,Independent researcher,75.8,75.8,,,75.8,,,,,,,,
+P3_test,457,official,HUMAN,dsfasdfsdsdffd,akudfalif,75.7,,,75.7,,,,75.7,,,,,
+P3_test,458,official,HUMAN,MUSE,Independent,75.6,75.6,,,75.6,,,,,,,,
+P3_test,459,official,HUMAN,该发火就发火,abc,75.4,75.4,,,75.4,,,,,,,,
+P3_test,460,official,HUMAN,skoman,skoman,75.4,,,75.4,,,,75.4,,,,,
+P3_test,461,official,HUMAN,df_dx,Fudan University,75.4,75.4,,,75.4,,,,,,,,
+P3_test,462,official,HUMAN,stitch,claf,75.3,75.3,,,75.3,,,,,,,,
+P3_test,463,official,HUMAN,Canchen Technology,Canchen Technology,75.0,75.0,,,75.0,,,,,,,,
+P3_test,464,official,HUMAN,asxcas,asddfdds,74.8,74.8,,,74.8,,,,,,,,
+P3_test,465,official,HUMAN,ye,sustech,74.7,74.7,,,74.7,,,,,,,,
+P3_test,466,official,HUMAN,Lai,Independent researcher,74.6,74.6,,,74.6,,,,,,,,
+P3_test,467,official,HUMAN,txt,Independent researcher,74.6,,,74.6,,,,74.6,,,,,
+P3_test,468,official,HUMAN,TaylorSW Labs,Independent researcher,74.4,,,74.4,,,,74.4,,,,,
+P3_test,469,official,HUMAN,eeeefeee,asdfasdfawsfee,74.4,74.4,,,74.4,,,,,,,,
+P3_test,470,official,HUMAN,afasdf,afaff,74.3,74.3,,,74.3,,,,,,,,
+P3_test,471,official,HUMAN,fastestturtle,Hogwards,74.3,,,74.3,,,,74.3,,,,,
+P3_test,472,official,HUMAN,DuckDuckGoGo,UCLA,74.1,,74.1,,,72.6,75.6,,,,,,
+P3_test,473,official,HUMAN,zzzz,independent researcher,74.0,74.0,,,74.0,,,,,,,,
+P3_test,474,official,HUMAN,Shhs,Dhshs,73.9,73.9,,,73.9,,,,,,,,
+P3_test,475,official,HUMAN,adada,adadd,73.4,73.4,,,73.4,,,,,,,,
+P3_test,476,official,HUMAN,K4,Peking University,73.4,73.4,,,73.4,,,,,,,,
+P3_test,477,official,HUMAN,Human Team,shenzhen,73.4,,,73.4,,,,73.4,,,,,
+P3_test,478,official,AGENT,booself,independent researcher,72.8,72.8,,,72.8,,,,,,,,
+P3_test,479,official,HUMAN,You,"The Chinese University of Hong Kong, Shenzhen",72.8,72.8,,,72.8,,,,,,,,
+P3_test,480,official,HUMAN,LMG-StatLearn,Peking University,72.7,72.7,,,72.7,,,,,,,,
+P3_test,481,official,HUMAN,sylu,indpendent,72.7,,,72.7,,,,72.7,,,,,
+P3_test,482,official,HUMAN,it,independent researcher,72.7,,,72.7,,,,72.7,,,,,
+P3_test,483,official,HUMAN,Myth,Independent Researcher,72.5,,,72.5,,,,72.5,,,,,
+P3_test,484,official,HUMAN,EmbroyoForger,Independent Researcher,72.2,,,72.2,,,,72.2,,,,,
+P3_test,485,official,HUMAN,RNAcentre,Guangzhou National Laboratory,72.2,72.2,,,72.2,,,,,,,,
+P3_test,486,official,HUMAN,ABC,abc,71.1,,,71.1,,,,71.1,,,,,
+P3_test,487,official,HUMAN,epsilon,Indepedent Researcher,71.0,,,71.0,,,,71.0,,,,,
+P3_test,488,official,HUMAN,PKU_SMS_TEAM1,Peking University,70.8,70.8,,,70.8,,,,,,,,
+P3_test,489,official,HUMAN,ve,Independent researcher,70.8,,20.0,50.9,,39.9,,50.9,,,,,
+P3_test,490,official,HUMAN,keencinder26,keencinder26,70.8,,,70.8,,,,70.8,,,,,
+P3_test,491,official,AGENT,xxx,QW,70.8,70.8,,,70.8,,,,,,,,
+P3_test,492,official,HUMAN,SMPMV,Federal University of Viçosa,70.7,70.7,,,70.7,,,,,,,,
+P3_test,493,official,HUMAN,Nailong,Independent researcher,70.0,70.0,,,70.0,,,,,,,,
+P3_test,494,official,HUMAN,Hi F,NCCHD,69.8,69.8,,,69.8,,,,,,,,
+P3_test,495,official,HUMAN,fxy1101,Inner,69.6,69.6,,,69.6,,,,,,,,
+P3_test,496,official,HUMAN,Statistic,Peking University,69.5,69.5,,,69.5,,,,,,,,
+P3_test,497,official,HUMAN,ltyyzl1099,IMU,69.4,69.4,,,69.4,,,,,,,,
+P3_test,498,official,HUMAN,daniel0,Federal University of Viçosa,69.4,69.4,,,69.4,,,,,,,,
+P3_test,499,official,HUMAN,Naie Long,Monash University,68.7,,68.7,,,67.0,70.4,,,,,,
+P3_test,500,official,HUMAN,saikyawhla899616,Independent researcher,68.7,,,68.7,,,,68.7,,,,,
+P3_test,501,official,HUMAN,Messiii,CMU,68.7,,68.7,,,66.2,71.1,,,,,,
+P3_test,502,official,HUMAN,echo97,echo97,68.3,,,68.3,,,,68.3,,,,,
+P3_test,503,official,HUMAN,yzl0412,Inner Mongolia University,68.1,68.1,,,68.1,,,,,,,,
+P3_test,504,official,HUMAN,reject_to_fail,Independent researcher,67.0,,67.0,,,62.2,71.7,,,,,,
+P3_test,505,official,HUMAN,Tru,Independent Researcher,66.8,,66.8,,,58.8,74.8,,,,,,
+P3_test,506,official,HUMAN,LQS,independent,66.1,,66.1,,,54.2,78.0,,,,,,
+P3_test,507,official,HUMAN,Foo_fighters_04,independent researcher,64.0,64.0,,,64.0,,,,,,,,
+P3_test,508,official,HUMAN,CiciRUN,"University of California, Irvine",63.0,,,63.0,,,,63.0,,,,,
+P3_test,509,official,HUMAN,7sdwf6z9s7,Duke,62.4,,,62.4,,,,62.4,,,,,
+P3_test,510,official,HUMAN,cdd,gdc,60.0,,,60.0,,,,60.0,,,,,
+P3_test,511,official,HUMAN,zll,Independent researcher,59.8,,,59.8,,,,59.8,,,,,
+P3_test,512,official,HUMAN,Tsaing,Independent researcher,59.6,,59.6,,,49.2,70.1,,,,,,
+P3_test,513,official,HUMAN,Arg,University of Chinese Academy of Sscience,59.6,,,59.6,,,,59.6,,,,,
+P3_test,514,official,AGENT,adwa,jinan,59.3,,59.3,,,49.6,69.0,,,,,,
+P3_test,515,official,HUMAN,hhhiii,independent,59.3,,,59.3,,,,59.3,,,,,
+P3_test,516,official,HUMAN,sss,[contact removed],58.9,,58.9,,,47.1,70.7,,,,,,
+P3_test,517,official,HUMAN,zara,independent,58.8,,,58.8,,,,58.8,,,,,
+P3_test,518,official,HUMAN,VIEC,Independent researcher,58.0,,58.0,,,46.5,69.4,,,,,,
+P3_test,519,official,HUMAN,JEY,Indenpendent,57.1,57.1,,,57.1,,,,,,,,
+P3_test,520,official,HUMAN,winterday,PKD,56.9,56.9,,,56.9,,,,,,,,
+P3_test,521,official,HUMAN,Who Signed Us Up for This?,National Taiwan University,56.4,,56.4,,,44.9,67.9,,,,,,
+P3_test,522,official,AGENT,BioGeMT,University of Malta,56.0,56.0,,,56.0,,,,,,,,
+P3_test,523,official,AGENT,V&C,Université de Rennes,55.4,,55.4,,,49.5,61.3,,,,,,
+P3_test,524,official,HUMAN,Natural Technology,Independent Researcher,55.3,,,55.3,,,,55.3,,,,,
+P3_test,525,official,HUMAN,lllp,[contact removed],55.2,,,55.2,,,,55.2,,,,,
+P3_test,526,official,AGENT,karinaDen team,Independent researcher,54.4,54.4,,,54.4,,,,,,,,
+P3_test,527,official,HUMAN,哈吉米拯救世界,Harbin Institute of technology,53.7,,,53.7,,,,53.7,,,,,
+P3_test,528,official,HUMAN,smy_glc,Sustech,53.7,53.7,,,53.7,,,,,,,,
+P3_test,529,official,HUMAN,狗熊哆嗦毛,Independent researcher,53.6,,,53.6,,,,53.6,,,,,
+P3_test,530,official,HUMAN,2026,Independent researcher,53.6,,,53.6,,,,53.6,,,,,
+P3_test,531,official,AGENT,linlab,中山大学,51.2,,,51.2,,,,51.2,,,,,
+P3_test,532,official,HUMAN,diem,Duke university,50.9,,,50.9,,,,50.9,,,,,
+P3_test,533,official,HUMAN,abc,Anonymous,50.9,,,50.9,,,,50.9,,,,,
+P3_test,534,official,HUMAN,JF,HFU,50.7,,,50.7,,,,50.7,,,,,
+P3_test,535,official,HUMAN,Erica0915,Oregon State University,50.5,,,50.5,,,,50.5,,,,,
+P3_test,536,official,HUMAN,GraceYOU,OHSU,50.2,,,50.2,,,,50.2,,,,,
+P3_test,537,official,HUMAN,ana ufv,Federal University of Viçosa,49.9,49.9,,,49.9,,,,,,,,
+P3_test,538,official,HUMAN,llt,Independent researcher,49.9,,,49.9,,,,49.9,,,,,
+P3_test,539,official,HUMAN,llp0503,Independent researcher,49.0,,,49.0,,,,49.0,,,,,
+P3_test,540,official,HUMAN,ZJ's Team,Independent researcher,48.9,48.9,,,48.9,,,,,,,,
+P3_test,541,official,AGENT,omnia,European Molecular Biology Lab,47.6,47.6,,,47.6,,,,,,,,
+P3_test,542,official,HUMAN,Shiny,BGI research,46.7,,,46.7,,,,46.7,,,,,
+P3_test,543,official,HUMAN,lunarridge96,Independent researcher,40.6,,40.6,,,,81.1,,,,,,
+P3_test,544,official,HUMAN,cjh,Independent researcher,40.4,,40.4,,,,80.9,,,,,,
+P3_test,545,official,HUMAN,Kevy,Independent Researcher,39.2,,39.2,,,,78.3,,,,,,
+P3_test,546,official,HUMAN,water,xigua,36.8,,36.8,,,73.5,,,,,,,
+P3_test,547,official,HUMAN,fzc,ShenZhen university,36.7,,36.7,,,,73.4,,,,,,
+P3_test,548,official,HUMAN,TimTim12,CMU,36.5,,36.5,,,73.1,,,,,,,
+P3_test,549,official,HUMAN,SusanFlowerBio,Independent researcher,36.5,,36.5,,,72.9,,,,,,,
+P3_test,550,official,HUMAN,nailong,Independent researcher,35.9,,35.9,,,,71.9,,,,,,
+P3_test,551,official,HUMAN,Fancy2,THU,35.5,,35.5,,,71.0,,,,,,,
+P3_test,552,official,HUMAN,薄肌理论,Independent researcher,35.1,,35.1,,,,70.3,,,,,,
+P3_test,553,official,HUMAN,Football ABC,CMU,34.6,,34.6,,,69.3,,,,,,,
+P3_test,554,official,HUMAN,Bioooo-2097,Independent Researcher,34.6,,34.6,,,69.3,,,,,,,
+P3_test,555,official,HUMAN,virtual embryo,Tongji University,34.6,,34.6,,,69.2,,,,,,,
+P3_test,556,official,HUMAN,duiduiduidui,IMU,34.0,,34.0,,,,68.1,,,,,,
+P3_test,557,official,HUMAN,IsabelElectra Team,MIT,34.0,,34.0,,,,68.1,,,,,,
+P3_test,558,official,HUMAN,a no name team,Independent researcher,33.6,,33.6,,,,67.2,,,,,,
+P3_test,559,official,HUMAN,G.,myself,33.5,,33.5,,,67.1,,,,,,,
+P3_test,560,official,HUMAN,Edison Goods,MIT,33.0,,33.0,,,65.9,,,,,,,
+P3_test,561,official,HUMAN,CaiCell,Independent researcher,32.8,,32.8,,,,65.6,,,,,,
+P3_test,562,official,HUMAN,duiduidui,IMU,32.8,,32.8,,,,65.6,,,,,,
+P3_test,563,official,HUMAN,Taylor MMM,CMU,32.7,,32.7,,,65.4,,,,,,,
+P3_test,564,official,HUMAN,IT4Bio,Independent researcher,32.4,,32.4,,,64.7,,,,,,,
+P3_test,565,official,HUMAN,Fancy,THU,32.4,,32.4,,,64.7,,,,,,,
+P3_test,566,official,HUMAN,jiaguo2,独立研究者,32.3,,32.3,,,,64.5,,,,,,
+P3_test,567,official,HUMAN,Dadadada,CMU,32.2,,32.2,,,64.5,,,,,,,
+P3_test,568,official,HUMAN,Uski,Independent Researcher,32.2,,32.2,,,64.5,,,,,,,
+P3_test,569,official,HUMAN,CMU-Best,CMU,32.2,,32.2,,,64.4,,,,,,,
+P3_test,570,official,HUMAN,mnwgvds,Independent researcher,32.1,,32.1,,,64.2,,,,,,,
+P3_test,571,official,HUMAN,no name,Independent researcher,32.0,,32.0,,,,64.0,,,,,,
+P3_test,572,official,HUMAN,littlebird Team,PKU,31.5,,31.5,,,63.1,,,,,,,
+P3_test,573,official,HUMAN,Bioooo-2,Independent Researcher,31.0,,31.0,,,62.0,,,,,,,
+P3_test,574,official,HUMAN,John Roos,Independent researcher,31.0,,31.0,,,61.9,,,,,,,
+P3_test,575,official,HUMAN,Tzer HancLab,University of California San Diego,30.8,,30.8,,,,61.5,,,,,,
+P3_test,576,official,HUMAN,Kappa,Independent Researcher,29.5,,29.5,,,58.9,,,,,,,
+P3_test,577,official,HUMAN,Beta,Independent Researcher,29.3,,29.3,,,58.5,,,,,,,
+P3_test,578,official,HUMAN,Hhhhhhh,Zhejiang University,28.9,,28.9,,,57.8,,,,,,,
+P3_test,579,official,HUMAN,Long,Zhejiang University,28.9,,28.9,,,57.8,,,,,,,
+P3_test,580,official,HUMAN,嗯=哦哦哦哦哦,独立研究者,28.7,,28.7,,,57.4,,,,,,,
+P3_test,581,official,AGENT,KKLUV,Independent,25.1,,25.1,,,50.3,,,,,,,
+P3_test,582,official,HUMAN,Man Human,Independent researcher,24.3,,24.3,,,48.5,,,,,,,
+P3_test,583,official,HUMAN,Try1Try,USTC,24.2,,24.2,,,48.4,,,,,,,
+P3_test,584,official,HUMAN,Virtual,Independent researcher,20.3,,20.3,,,40.6,,,,,,,
+P3_test,585,official,AGENT,Mendel,Independent researcher,16.6,,16.6,,,33.1,,,,,,,
+P3_test,586,official,HUMAN,BadGuyGJ,IMU,12.3,,12.3,,,,24.6,,,,,,
+P2_frozen,1,official,HUMAN,Ivan & Arnav,Independent Researcher,243.5,80.6,76.2,86.7,,,,,80.6,76.4,74.0,78.3,86.7
+P2_frozen,2,partner,HUMAN,EigenLab Yukon,,240.8,79.5,78.2,83.0,,,,,79.5,77.0,75.8,81.9,83.0
+P2_frozen,3,official,HUMAN,VCDesign,UM,234.9,78.8,74.5,81.6,,,,,78.8,73.5,74.7,75.3,81.6
+P2_frozen,4,official,AGENT,Anonymous,Anonymous,231.4,78.1,72.3,81.0,,,,,78.1,74.3,66.6,76.1,81.0
+P2_frozen,5,official,HUMAN,Bat,Peking University,230.6,76.8,71.6,82.2,,,,,76.8,72.0,68.7,74.0,82.2
+P2_frozen,6,official,AGENT,cookie,Independent researcher,230.1,78.1,71.4,80.6,,,,,78.1,73.9,66.6,73.9,80.6
+P2_frozen,7,official,HUMAN,EmbryoForge,GUANGZHOU MEDICAL UNIVERSITY,227.7,76.1,72.0,79.7,,,,,76.1,73.7,67.7,74.5,79.7
+P2_frozen,8,official,HUMAN,KanyeWest,SundayService,226.4,75.3,70.4,80.7,,,,,75.3,72.6,65.8,72.9,80.7
+P2_frozen,9,official,HUMAN,Eternal Existence,"Hangzhou Weiyin Technology Co., Ltd",225.4,75.7,70.1,79.6,,,,,75.7,68.5,67.1,74.6,79.6
+P2_frozen,10,official,HUMAN,Omazili Manbo,Heidelberg University,222.9,71.6,73.7,77.6,,,,,71.6,76.0,67.3,77.7,77.6
+P2_frozen,11,official,AGENT,syl,yuling,222.6,71.4,71.2,80.0,,,,,71.4,69.7,67.2,76.8,80.0
+P2_frozen,12,official,HUMAN,Independent,Independent researcher,222.6,73.9,68.8,79.9,,,,,73.9,71.4,63.0,71.9,79.9
+P2_frozen,13,official,AGENT,ko,independent researcher,222.2,71.6,71.2,79.4,,,,,71.6,69.9,66.9,76.8,79.4
+P2_frozen,14,official,HUMAN,Partytime,CUHK,221.9,73.7,68.8,79.4,,,,,73.7,71.3,63.3,71.9,79.4
+P2_frozen,15,official,AGENT,翻斗花园,independent,221.2,71.5,69.9,79.8,,,,,71.5,69.2,64.5,76.1,79.8
+P2_frozen,16,official,AGENT,alan,independent research,221.1,71.6,69.5,80.0,,,,,71.6,68.0,64.5,76.1,80.0
+P2_frozen,17,official,AGENT,Ablation,Irvine Valley College,220.8,69.3,72.5,79.0,,,,,69.3,72.3,67.8,77.5,79.0
+P2_frozen,18,official,HUMAN,Rapunzel,Australian National University,220.6,71.6,70.4,78.6,,,,,71.6,69.4,65.7,76.1,78.6
+P2_frozen,19,official,AGENT,HRain,Independent researcher,220.1,71.1,71.0,78.1,,,,,71.1,71.5,65.8,75.6,78.1
+P2_frozen,20,official,AGENT,YB-Salvectors,Shaoxing Salvectors Biotechnology LTD,219.1,68.8,69.7,80.5,,,,,68.8,69.8,62.7,76.8,80.5
+P2_frozen,21,official,AGENT,IAI Lab（HIT）,Harbin Institute of Technology,217.6,72.2,70.1,75.2,,,,,72.2,70.8,64.5,75.1,75.2
+P2_frozen,22,official,HUMAN,GISL,Columbia University,216.3,71.5,68.0,76.8,,,,,71.5,68.7,59.1,76.1,76.8
+P2_frozen,23,official,HUMAN,SP,KAIST,215.6,70.5,68.1,77.0,,,,,70.5,70.2,59.8,74.2,77.0
+P2_frozen,24,official,HUMAN,CellVR,Independent researcher,214.1,72.3,68.6,73.3,,,,,72.3,69.9,62.7,73.1,73.3
+P2_frozen,25,official,HUMAN,Naazimsnh02,Independent researcher,213.3,71.7,67.0,74.7,,,,,71.7,71.1,58.8,71.0,74.7
+P2_frozen,26,official,HUMAN,Composition,Independent researcher,213.0,70.6,66.3,76.1,,,,,70.6,67.9,60.6,70.5,76.1
+P2_frozen,27,official,HUMAN,Druggable,Independent researcher,212.9,71.7,67.6,73.6,,,,,71.7,72.8,55.4,74.6,73.6
+P2_frozen,28,official,HUMAN,APC_TDC,Independent researcher,211.9,69.6,67.0,75.3,,,,,69.6,69.5,59.0,72.6,75.3
+P2_frozen,29,official,HUMAN,OutOfMemory,LuxCarta Technology,211.7,71.1,65.8,74.8,,,,,71.1,65.6,59.8,72.0,74.8
+P2_frozen,30,official,HUMAN,ppxn,KKK,211.3,67.4,67.4,76.6,,,,,67.4,69.2,59.9,73.0,76.6
+P2_frozen,31,official,HUMAN,VECOmics,LUCACell,210.2,71.1,66.6,72.6,,,,,71.1,70.7,59.3,69.7,72.6
+P2_frozen,32,official,AGENT,Actuarial Tutor,Independent researcher,209.4,66.6,67.1,75.8,,,,,66.6,63.1,67.4,70.7,75.8
+P2_frozen,33,official,HUMAN,AJK,Independent Researcher,209.3,70.7,65.8,72.7,,,,,70.7,69.7,58.9,68.8,72.7
+P2_frozen,34,official,HUMAN,KAVALAN,Independent researcher,209.2,74.0,62.4,72.8,,,,,74.0,68.8,50.9,67.4,72.8
+P2_frozen,35,official,HUMAN,The Gastronauts,University of Pittsburgh School of Medicine,208.9,67.5,67.1,74.2,,,,,67.5,67.1,60.6,73.7,74.2
+P2_frozen,36,official,AGENT,doro,DKFZ,208.5,66.0,69.2,73.3,,,,,66.0,69.4,61.7,76.6,73.3
+P2_frozen,37,official,HUMAN,IOTA_BNBU,IOTA_BNBU,207.4,68.1,64.2,75.0,,,,,68.1,69.1,55.0,68.5,75.0
+P2_frozen,38,official,HUMAN,BioCosmos X,BioCosmos X,207.2,70.0,63.4,73.8,,,,,70.0,68.5,54.6,67.2,73.8
+P2_frozen,39,official,AGENT,san,Shandong University,207.1,65.7,69.4,72.0,,,,,65.7,70.4,62.9,74.9,72.0
+P2_frozen,40,official,HUMAN,Biological Research Intelligence,Independent researcher,206.8,70.6,64.2,72.0,,,,,70.6,65.8,56.3,70.6,72.0
+P2_frozen,41,official,HUMAN,Canchen Technology,Canchen Technology,206.8,66.9,74.5,65.4,,,,,66.9,73.3,70.1,79.9,65.4
+P2_frozen,42,official,AGENT,Rafael,Independent Researcher,206.7,65.5,67.1,74.1,,,,,65.5,69.4,61.2,70.7,74.1
+P2_frozen,43,official,HUMAN,Physical Fossil,Shanghai Medical College of Fudan University,205.1,68.1,64.8,72.2,,,,,68.1,69.7,56.9,67.8,72.2
+P2_frozen,44,official,HUMAN,jiyang,Independent researcher,204.7,69.1,66.5,69.1,,,,,69.1,69.4,59.8,70.4,69.1
+P2_frozen,45,official,HUMAN,khj1222,Independent researcher,204.7,64.4,68.3,72.0,,,,,64.4,70.2,59.9,74.8,72.0
+P2_frozen,46,official,HUMAN,MAGUS.PhAI,China Pharmaceutical University; Nanjing University,204.6,69.1,65.3,70.3,,,,,69.1,68.5,57.3,70.0,70.3
+P2_frozen,47,official,HUMAN,REVISE,SAIS,202.5,64.1,66.1,72.3,,,,,64.1,67.2,56.6,74.6,72.3
+P2_frozen,48,official,HUMAN,dashuai_REVISE,SAIS,202.5,64.1,66.1,72.3,,,,,64.1,67.2,56.5,74.6,72.3
+P2_frozen,49,official,HUMAN,my_team,SAIS,202.5,64.1,66.1,72.3,,,,,64.1,67.2,56.5,74.6,72.3
+P2_frozen,50,official,HUMAN,πAI Lab,International Academy of Phronesis Medicine (Guangdong),202.4,64.1,66.0,72.3,,,,,64.1,67.2,56.2,74.6,72.3
+P2_frozen,51,official,HUMAN,Blackbox,Independent researcher,201.8,63.4,66.1,72.3,,,,,63.4,68.0,60.6,69.5,72.3
+P2_frozen,52,official,HUMAN,iMak AI Lab,Independent researcher,201.6,65.0,63.6,73.1,,,,,65.0,65.3,59.0,66.4,73.1
+P2_frozen,53,official,AGENT,Sho Okiyama,Aillis,201.1,63.8,63.6,73.7,,,,,63.8,61.9,58.6,70.4,73.7
+P2_frozen,54,official,HUMAN,chill,Independent researcher,200.0,65.6,62.1,72.3,,,,,65.6,62.1,55.1,69.0,72.3
+P2_frozen,55,official,HUMAN,Heisenberg,LinGang Lab,199.7,64.4,65.7,69.6,,,,,64.4,68.5,56.6,72.1,69.6
+P2_frozen,56,official,HUMAN,Team K,Independent researcher,199.7,64.4,65.7,69.5,,,,,64.4,68.5,56.6,72.1,69.5
+P2_frozen,57,official,HUMAN,SYSUSEA,Sun Yat-sen University,199.6,64.0,64.6,71.0,,,,,64.0,68.9,57.6,67.3,71.0
+P2_frozen,58,official,HUMAN,Flying Dutchman,Independent researcher,199.6,64.4,65.7,69.5,,,,,64.4,68.3,56.5,72.1,69.5
+P2_frozen,59,official,HUMAN,Cloud‑IntelliPharm,Yunnan Normal University,199.3,64.9,64.6,69.8,,,,,64.9,67.2,59.5,67.1,69.8
+P2_frozen,60,official,HUMAN,Bio_NUDT,National University of Defense Technology,199.1,62.4,65.3,71.3,,,,,62.4,67.6,56.4,71.9,71.3
+P2_frozen,61,official,HUMAN,goodgoodstudy_daydayup,Independent researcher,198.5,66.8,63.4,68.4,,,,,66.8,68.6,56.5,65.0,68.4
+P2_frozen,62,official,HUMAN,SLYZ,Independent researcher,196.6,64.6,64.5,67.5,,,,,64.6,71.6,56.1,65.9,67.5
+P2_frozen,63,official,HUMAN,WorldTree,Broad Institute,196.2,64.2,60.5,71.6,,,,,64.2,63.2,53.7,64.4,71.6
+P2_frozen,64,official,AGENT,popo,Independent researcher,196.0,62.0,65.9,68.1,,,,,62.0,67.5,59.3,71.0,68.1
+P2_frozen,65,official,AGENT,Teot,IOCAS,195.8,62.9,60.8,72.1,,,,,62.9,63.0,55.1,64.2,72.1
+P2_frozen,66,official,HUMAN,4224,UCSD,195.7,64.2,61.9,69.6,,,,,64.2,62.3,57.9,65.4,69.6
+P2_frozen,67,official,AGENT,agent_team,Yale,195.3,61.9,66.0,67.4,,,,,61.9,68.4,60.1,69.4,67.4
+P2_frozen,68,official,HUMAN,Nachbild,Independent researcher,194.4,64.8,62.6,67.0,,,,,64.8,66.8,60.2,60.7,67.0
+P2_frozen,69,official,AGENT,ryanleeai,Independent,194.3,58.9,63.8,71.6,,,,,58.9,69.4,53.9,68.0,71.6
+P2_frozen,70,official,HUMAN,Six Horse,"Academy of Mathematics and Systems Science, CAS",193.6,60.2,63.0,70.4,,,,,60.2,68.5,56.2,64.2,70.4
+P2_frozen,71,official,AGENT,jinsu.build,Independent researcher,193.4,58.7,64.0,70.8,,,,,58.7,65.0,59.3,67.5,70.8
+P2_frozen,72,official,HUMAN,You,"The Chinese University of Hong Kong, Shenzhen",193.0,61.5,62.2,69.3,,,,,61.5,64.9,54.9,66.9,69.3
+P2_frozen,73,official,HUMAN,Lc_Bio AILab,"Lc-Bio Technologies (Hangzhou) Co., Ltd.‌‌‌",192.9,67.4,59.3,66.2,,,,,67.4,61.9,53.8,62.3,66.2
+P2_frozen,74,official,AGENT,yu,Independent researcher,192.7,61.8,65.9,65.0,,,,,61.8,67.6,59.2,71.0,65.0
+P2_frozen,75,official,AGENT,Access Denied,Ahmedabad University,192.4,59.2,62.1,71.1,,,,,59.2,65.0,57.9,63.4,71.1
+P2_frozen,76,official,AGENT,LongWz,Independent researcher,191.5,63.3,64.8,63.4,,,,,63.3,64.7,61.8,67.9,63.4
+P2_frozen,77,official,HUMAN,Enarche,Stanford University,191.4,60.1,62.3,69.0,,,,,60.1,62.8,59.5,64.5,69.0
+P2_frozen,78,official,HUMAN,奶龍,Independent researcher,191.2,56.9,62.0,72.3,,,,,56.9,67.0,51.1,67.8,72.3
+P2_frozen,79,official,AGENT,Luuuu,"The Chinese University of Hong Kong, Shenzhen",190.9,59.3,60.4,71.2,,,,,59.3,65.3,53.8,62.2,71.2
+P2_frozen,80,official,HUMAN,wawa,Beijing Zhongguancun Academy,190.5,59.8,65.2,65.5,,,,,59.8,65.0,56.8,73.8,65.5
+P2_frozen,81,official,HUMAN,CellWeaver,National Institute of Informatics,190.1,62.7,58.5,68.9,,,,,62.7,59.6,51.2,64.8,68.9
+P2_frozen,82,official,AGENT,薄肌理论,Independent researcher,189.8,58.9,65.9,65.0,,,,,58.9,67.5,59.3,71.0,65.0
+P2_frozen,83,official,HUMAN,hachimi,Australian National University,189.7,57.8,63.2,68.6,,,,,57.8,69.0,56.2,64.6,68.6
+P2_frozen,84,official,HUMAN,WitchKraft,Tata consultancy services,189.0,58.2,62.5,68.3,,,,,58.2,64.5,54.3,68.5,68.3
+P2_frozen,85,official,AGENT,445researchers,Independent researcher,188.9,57.0,64.9,67.0,,,,,57.0,66.3,54.9,73.5,67.0
+P2_frozen,86,official,AGENT,EvoAgent,"Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences",188.7,60.0,62.1,66.6,,,,,60.0,63.5,56.3,66.4,66.6
+P2_frozen,87,official,HUMAN,Nyist_BellAILab,Nanyang Institute of Technology,188.7,59.4,60.7,68.6,,,,,59.4,64.8,52.6,64.7,68.6
+P2_frozen,88,official,HUMAN,gbuBio,Great Bay University,188.5,60.4,62.1,66.1,,,,,60.4,63.4,57.8,64.9,66.1
+P2_frozen,89,official,HUMAN,EmbryoFlow,Fudan University,188.3,59.4,62.3,66.6,,,,,59.4,67.5,55.2,64.3,66.6
+P2_frozen,90,official,AGENT,TWTWTWT,Peking University,188.3,57.2,64.2,66.8,,,,,57.2,65.6,55.9,71.2,66.8
+P2_frozen,91,official,HUMAN,aa,Independent researcher,187.9,59.8,60.8,67.3,,,,,59.8,63.0,52.8,66.6,67.3
+P2_frozen,92,official,HUMAN,Monstera,Waseda University,187.9,56.5,60.7,70.7,,,,,56.5,62.9,53.4,65.9,70.7
+P2_frozen,93,official,AGENT,OxIDEA,Independent researcher,187.9,53.3,61.3,73.2,,,,,53.3,62.3,55.4,66.3,73.2
+P2_frozen,94,official,HUMAN,abggg,ueth,187.5,56.4,58.4,72.7,,,,,56.4,59.8,55.1,60.2,72.7
+P2_frozen,95,official,AGENT,Ling,Wenzhou Medical University,187.4,59.2,63.3,64.8,,,,,59.2,65.7,55.5,68.8,64.8
+P2_frozen,96,official,AGENT,ZeroR,Pulchowk Campus,187.3,57.1,61.9,68.3,,,,,57.1,61.4,57.4,67.0,68.3
+P2_frozen,97,official,HUMAN,Wuli,University of Hamburg,186.8,60.5,58.9,67.4,,,,,60.5,59.6,54.3,63.0,67.4
+P2_frozen,98,official,HUMAN,randomname,Independent Researcher,186.6,65.2,64.2,57.2,,,,,65.2,60.2,61.9,70.6,57.2
+P2_frozen,99,official,HUMAN,YuXiaoqing,Independent researcher,186.3,64.0,64.3,58.0,,,,,64.0,68.0,57.9,67.2,58.0
+P2_frozen,100,official,HUMAN,df_dx,Fudan University,186.0,60.7,59.8,65.4,,,,,60.7,64.2,55.3,59.9,65.4
+P2_frozen,101,official,HUMAN,OkidokiNTU,National Taiwan University,185.7,55.3,59.6,70.7,,,,,55.3,64.6,51.2,63.1,70.7
+P2_frozen,102,official,AGENT,Elysium Labs,Elysium Labs,185.4,54.0,62.6,68.8,,,,,54.0,65.1,59.0,63.8,68.8
+P2_frozen,103,official,AGENT,VEmbryo-Agent,Beihang University,185.2,54.1,64.3,66.8,,,,,54.1,69.7,57.6,65.7,66.8
+P2_frozen,104,official,HUMAN,abg,UET,184.9,55.3,56.7,72.9,,,,,55.3,62.0,48.9,59.2,72.9
+P2_frozen,105,official,HUMAN,_4418_,Turkstat,184.8,58.5,63.3,63.0,,,,,58.5,64.4,58.8,66.8,63.0
+P2_frozen,106,official,AGENT,loop,Hong Kong University of Science and Technology (Guangzhou),184.8,55.3,64.0,65.5,,,,,55.3,65.7,59.0,67.3,65.5
+P2_frozen,107,official,HUMAN,Pjackss,Independent Researcher,184.7,58.9,61.7,64.1,,,,,58.9,64.6,54.6,66.0,64.1
+P2_frozen,108,official,AGENT,have a try,Shanghai Innovation Institute,184.3,59.0,60.6,64.7,,,,,59.0,61.2,55.8,64.8,64.7
+P2_frozen,109,official,HUMAN,oxtium,深圳津渡生物医学科技有限公司,184.2,57.4,65.5,61.2,,,,,57.4,68.0,59.3,69.4,61.2
+P2_frozen,110,official,HUMAN,Luminescent,Hubei University of Economic,183.8,57.8,59.3,66.7,,,,,57.8,63.9,51.7,62.5,66.7
+P2_frozen,111,official,HUMAN,idiotomic,Independent researcher,182.6,53.8,62.9,65.9,,,,,53.8,66.2,55.2,67.3,65.9
+P2_frozen,112,official,HUMAN,Ye Lab,The Hong Kong Polytechnic University,182.3,55.3,59.6,67.4,,,,,55.3,64.8,55.2,58.9,67.4
+P2_frozen,113,official,AGENT,Neural Genesis,LMU Munich,181.4,53.6,60.2,67.7,,,,,53.6,62.5,52.2,66.0,67.7
+P2_frozen,114,official,HUMAN,GrowAI,IT University of Copenhagen,181.0,53.1,60.2,67.7,,,,,53.1,63.2,51.8,65.6,67.7
+P2_frozen,115,official,HUMAN,yuhan cao,Independent researcher,181.0,64.1,68.3,48.6,,,,,64.1,70.5,60.4,73.9,48.6
+P2_frozen,116,official,HUMAN,team,Independent researcher,180.9,57.7,62.6,60.6,,,,,57.7,65.2,55.5,67.0,60.6
+P2_frozen,117,official,HUMAN,DataRockstar,University of Sao Paulo,180.6,50.7,62.6,67.3,,,,,50.7,66.7,55.1,65.9,67.3
+P2_frozen,118,official,HUMAN,Barry,nus,179.9,57.2,59.3,63.5,,,,,57.2,66.3,55.0,56.5,63.5
+P2_frozen,119,official,HUMAN,USTC_QuLabAI,University of Science and Technology of China,179.9,56.4,57.7,65.9,,,,,56.4,61.1,52.8,59.0,65.9
+P2_frozen,120,official,HUMAN,Agent_Test,Independent researcher,179.1,51.9,59.4,67.8,,,,,51.9,64.2,54.1,59.8,67.8
+P2_frozen,121,official,AGENT,dzchen,中国科学院广州生物医药与健康研究院,179.1,59.3,59.9,60.0,,,,,59.3,59.5,57.1,63.0,60.0
+P2_frozen,122,official,HUMAN,Uncertainty,independent reseacher,178.6,53.2,61.9,63.5,,,,,53.2,62.4,49.9,73.2,63.5
+P2_frozen,123,official,HUMAN,virtual brain,the University of Hong Kong,178.3,54.3,57.9,66.1,,,,,54.3,62.2,53.6,58.0,66.1
+P2_frozen,124,official,HUMAN,No free lunch,National Taiwan University,178.0,52.4,58.0,67.6,,,,,52.4,58.1,54.9,61.0,67.6
+P2_frozen,125,official,HUMAN,MagiAnima,Peking University,177.5,51.7,59.6,66.2,,,,,51.7,60.9,54.2,63.6,66.2
+P2_frozen,126,official,AGENT,Yan Su,Independent researcher,177.2,60.0,51.2,66.0,,,,,60.0,49.6,53.1,51.1,66.0
+P2_frozen,127,official,HUMAN,DJ B&G,Independent,177.1,53.3,58.5,65.4,,,,,53.3,60.6,50.6,64.2,65.4
+P2_frozen,128,official,HUMAN,VIEC,Independent researcher,177.0,56.7,59.0,61.3,,,,,56.7,60.8,53.7,62.5,61.3
+P2_frozen,129,official,AGENT,Biomni-TusoAI,Phylo,176.9,50.9,62.7,63.3,,,,,50.9,67.7,57.1,63.2,63.3
+P2_frozen,130,official,HUMAN,HY,Independent researcher,176.5,60.9,62.7,53.0,,,,,60.9,62.6,59.9,65.4,53.0
+P2_frozen,131,official,AGENT,LeeSCU,Sichuan University,176.5,51.3,62.4,62.8,,,,,51.3,64.1,54.5,68.5,62.8
+P2_frozen,132,official,HUMAN,Ma,Independent researcher,176.2,60.2,44.2,71.8,,,,,60.2,68.5,,64.2,71.8
+P2_frozen,133,official,AGENT,alvar0,Independent Researcher,176.2,58.2,61.2,56.7,,,,,58.2,64.8,54.7,64.2,56.7
+P2_frozen,134,official,HUMAN,Twisters,National Institute of Technology Karnataka,175.9,50.7,58.5,66.7,,,,,50.7,63.2,52.5,59.8,66.7
+P2_frozen,135,official,HUMAN,AmadeusBio,Independent researcher,175.5,53.5,57.8,64.2,,,,,53.5,60.3,51.6,61.6,64.2
+P2_frozen,136,official,HUMAN,KADS,Center for Bio- and Medical Technologies,175.3,53.2,62.9,59.2,,,,,53.2,68.0,54.3,66.4,59.2
+P2_frozen,137,official,HUMAN,???,Nanyang Institute of Technology,175.3,59.4,60.1,55.8,,,,,59.4,64.8,52.6,62.8,55.8
+P2_frozen,138,official,HUMAN,abc,Anonymous,173.9,47.9,61.4,64.6,,,,,47.9,64.4,52.8,66.9,64.6
+P2_frozen,139,official,AGENT,AsterFire HELIOS,Independent researcher,173.4,55.2,59.2,59.0,,,,,55.2,59.3,55.1,63.3,59.0
+P2_frozen,140,official,HUMAN,key,Independent researcher,173.0,67.1,57.9,48.0,,,,,67.1,57.7,53.8,62.3,48.0
+P2_frozen,141,official,HUMAN,4200,NYU,172.9,64.1,39.3,69.6,,,,,64.1,62.3,55.7,,69.6
+P2_frozen,142,official,HUMAN,S2WISH,Independent researcher,172.3,52.6,57.7,62.1,,,,,52.6,58.9,53.1,61.0,62.1
+P2_frozen,143,official,HUMAN,1,Independent Researcher,172.1,54.9,48.6,68.6,,,,,54.9,30.2,50.9,64.7,68.6
+P2_frozen,144,official,HUMAN,wsu-stack3d,Wayne State University,171.9,57.7,57.2,57.0,,,,,57.7,61.9,50.9,58.9,57.0
+P2_frozen,145,official,HUMAN,Dongmei,Independ researcher,171.9,53.1,59.5,59.3,,,,,53.1,61.9,51.8,64.9,59.3
+P2_frozen,146,official,HUMAN,番茄《学术高武：你管这叫天坑专业》,Shandong University,171.3,62.4,59.8,49.1,,,,,62.4,63.7,54.9,60.8,49.1
+P2_frozen,147,official,HUMAN,Mechano,Fudan University,171.0,62.5,62.6,45.9,,,,,62.5,67.6,53.2,67.1,45.9
+P2_frozen,148,official,HUMAN,Bioelpis,Chinese Academy of Sciences,170.9,50.7,62.4,57.8,,,,,50.7,63.2,56.1,67.8,57.8
+P2_frozen,149,official,HUMAN,？？？,Independent researcher,170.3,48.5,51.1,70.7,,,,,48.5,53.6,49.2,50.7,70.7
+P2_frozen,150,official,HUMAN,revolvere,Carnegie Mellon University,170.3,58.6,54.0,57.7,,,,,58.6,61.8,38.8,61.5,57.7
+P2_frozen,151,official,HUMAN,SilkLineage,Central South University,170.2,52.1,58.4,59.7,,,,,52.1,62.2,52.8,60.1,59.7
+P2_frozen,152,official,HUMAN,ZJ's Team,Independent researcher,170.2,58.7,63.7,47.8,,,,,58.7,68.3,57.6,65.0,47.8
+P2_frozen,153,official,AGENT,bingo,Independent researcher,169.2,55.2,65.7,48.3,,,,,55.2,68.5,59.1,69.5,48.3
+P2_frozen,154,official,HUMAN,MKHR,Makuhari Development Corporation,168.7,48.1,56.0,64.6,,,,,48.1,61.9,50.0,56.0,64.6
+P2_frozen,155,official,AGENT,chris_vas,Independent researcher,168.4,50.3,59.0,59.1,,,,,50.3,62.2,47.7,67.0,59.1
+P2_frozen,156,official,AGENT,My agent,Independent researche,168.4,51.2,57.5,59.7,,,,,51.2,58.1,54.1,60.2,59.7
+P2_frozen,157,official,HUMAN,Glenn Quagmire,Independent researcher,168.3,56.9,62.8,48.7,,,,,56.9,63.7,58.8,65.8,48.7
+P2_frozen,158,official,HUMAN,oxtium-ai,oxtium,168.3,55.0,64.9,48.3,,,,,55.0,67.2,58.5,69.0,48.3
+P2_frozen,159,official,HUMAN,Penseroso,Penseroso Technologies,168.1,61.3,58.9,47.9,,,,,61.3,65.2,46.9,64.6,47.9
+P2_frozen,160,official,HUMAN,Open Intelligence Hub,independent researcher,168.1,56.9,61.3,49.9,,,,,56.9,63.6,54.5,65.8,49.9
+P2_frozen,161,official,HUMAN,YST,Independent researcher,168.1,49.3,61.9,56.9,,,,,49.3,66.2,54.2,65.3,56.9
+P2_frozen,162,official,HUMAN,AllReal,independent research,167.8,49.5,58.3,60.0,,,,,49.5,61.3,53.8,59.8,60.0
+P2_frozen,163,official,AGENT,fufu,National Yang Ming Chiao Tung University,167.8,52.2,59.2,56.5,,,,,52.2,62.4,54.9,60.2,56.5
+P2_frozen,164,official,HUMAN,Two happy cats,Independent Researcher,167.5,50.0,58.0,59.5,,,,,50.0,60.5,51.4,62.1,59.5
+P2_frozen,165,official,HUMAN,JinLab,Westlake University,167.4,50.8,54.1,62.6,,,,,50.8,53.5,52.1,56.6,62.6
+P2_frozen,166,official,HUMAN,TOBE,Independent researcher,166.7,52.0,64.6,50.2,,,,,52.0,69.3,56.0,68.4,50.2
+P2_frozen,167,official,HUMAN,V-Fate,The Chinese University of Hong Kong，Shenzhen,166.7,54.8,55.7,56.1,,,,,54.8,54.4,49.4,63.4,56.1
+P2_frozen,168,official,HUMAN,raw-dream,Guangzhou Laboratory,166.2,56.7,60.1,49.4,,,,,56.7,62.5,52.9,65.0,49.4
+P2_frozen,169,official,AGENT,GTA,Independent researcher,166.0,49.7,61.3,55.0,,,,,49.7,64.7,54.7,64.6,55.0
+P2_frozen,170,official,HUMAN,EYESOFPRIESTESS,Beijing University of Posts and Telecommunications,165.8,52.9,59.2,53.8,,,,,52.9,58.9,51.7,66.8,53.8
+P2_frozen,171,official,HUMAN,Biohack,Independent researcher,165.5,58.7,60.7,46.1,,,,,58.7,65.8,51.8,64.6,46.1
+P2_frozen,172,official,HUMAN,humans still win?,Independent,165.1,57.7,62.0,45.4,,,,,57.7,61.6,56.8,67.7,45.4
+P2_frozen,173,official,HUMAN,Cisco,Independent Researcher,164.9,56.0,51.8,57.1,,,,,56.0,57.5,35.3,62.8,57.1
+P2_frozen,174,official,AGENT,Otis,Queensland University of Technology,164.8,50.8,58.2,55.7,,,,,50.8,60.8,53.5,60.4,55.7
+P2_frozen,175,official,AGENT,Yupeng Tang,Independent researcher,164.5,49.9,58.8,55.7,,,,,49.9,60.3,54.9,61.2,55.7
+P2_frozen,176,official,HUMAN,Sibling Cells,Amazon,164.2,50.3,59.6,54.2,,,,,50.3,63.7,50.3,64.8,54.2
+P2_frozen,177,official,HUMAN,PKU_CarlLab,PKU,164.1,50.9,59.0,54.2,,,,,50.9,64.9,49.6,62.7,54.2
+P2_frozen,178,official,HUMAN,ias,Shanghai Jiao Tong University,164.0,51.8,53.6,58.6,,,,,51.8,57.0,50.8,53.1,58.6
+P2_frozen,179,official,HUMAN,LifeCode,Independent,163.0,52.0,54.4,56.7,,,,,52.0,57.6,49.6,55.9,56.7
+P2_frozen,180,official,HUMAN,"I can ,so I up",Independent researcher,162.7,52.8,61.5,48.3,,,,,52.8,64.4,55.4,64.7,48.3
+P2_frozen,181,official,AGENT,Second Heart Field,Independent Researcher,162.1,57.6,55.9,48.5,,,,,57.6,55.4,53.3,59.0,48.5
+P2_frozen,182,official,AGENT,xk,[contact removed],161.4,55.5,59.4,46.6,,,,,55.5,64.0,55.2,58.9,46.6
+P2_frozen,183,official,HUMAN,PNH,POSTECH,161.4,50.1,44.8,66.5,,,,,50.1,46.2,34.5,53.6,66.5
+P2_frozen,184,official,HUMAN,Lab for AI in Medicine Aachen,University Clinics RWTH Aaachen,160.9,51.6,58.4,51.0,,,,,51.6,62.6,52.1,60.4,51.0
+P2_frozen,185,official,HUMAN,CCAI_Reler,Zhejiang University,160.9,53.2,61.8,45.9,,,,,53.2,64.3,53.9,67.2,45.9
+P2_frozen,186,official,HUMAN,one wispra,University of Chinese Academy of Sciences,160.7,48.1,55.6,57.0,,,,,48.1,59.2,52.1,55.5,57.0
+P2_frozen,187,official,HUMAN,Padu,GIBH,160.2,52.5,60.4,47.3,,,,,52.5,63.3,48.8,69.1,47.3
+P2_frozen,188,official,HUMAN,JIANG,Independent researcher,160.2,49.6,55.4,55.2,,,,,49.6,58.3,49.2,58.8,55.2
+P2_frozen,189,official,HUMAN,Leslie Lab,Tri-Institurional Computational Biology & Medicine,159.9,52.7,59.4,47.7,,,,,52.7,64.5,48.7,65.2,47.7
+P2_frozen,190,official,HUMAN,Sahara Desert,Stealth,159.7,49.2,53.8,56.7,,,,,49.2,56.1,49.3,56.1,56.7
+P2_frozen,191,official,HUMAN,LCAD,LCAD-UFES,159.6,49.0,50.4,60.1,,,,,49.0,50.0,51.0,50.4,60.1
+P2_frozen,192,official,AGENT,ChenNeuro,Peking University,159.5,51.0,57.7,50.8,,,,,51.0,60.0,49.8,63.3,50.8
+P2_frozen,193,official,AGENT,Patrick,ScienceOne AI,159.4,50.9,56.1,52.4,,,,,50.9,54.0,52.1,62.3,52.4
+P2_frozen,194,official,HUMAN,luna,University of Chinese Academy of Sciences,159.3,53.2,56.7,49.4,,,,,53.2,57.4,51.6,61.0,49.4
+P2_frozen,195,official,AGENT,GenMI,Mohamed bin Zayed University of Artificial Intelligence,159.1,54.3,36.9,67.9,,,,,54.3,,51.8,59.0,67.9
+P2_frozen,196,official,AGENT,BoilerCell,Independent researcher,159.1,49.3,59.2,50.6,,,,,49.3,59.8,49.5,68.4,50.6
+P2_frozen,197,official,AGENT,wei-agent,Independent Researcher,159.0,53.0,57.1,48.9,,,,,53.0,63.3,50.4,57.5,48.9
+P2_frozen,198,official,AGENT,agent-team,The ohio state university,158.6,52.3,57.9,48.3,,,,,52.3,65.1,48.4,60.3,48.3
+P2_frozen,199,official,HUMAN,XY,Independent researcher,158.4,48.6,52.6,57.2,,,,,48.6,51.3,51.5,54.9,57.2
+P2_frozen,200,official,HUMAN,VitaIntelli-CQU1,Chongqing University,158.2,51.6,59.3,47.3,,,,,51.6,64.9,53.9,59.0,47.3
+P2_frozen,201,official,HUMAN,Raptor,Monash University,158.0,56.6,55.2,46.2,,,,,56.6,58.5,50.2,56.9,46.2
+P2_frozen,202,official,HUMAN,High,The Chinese University of Hong Kong,157.9,60.9,50.8,46.2,,,,,60.9,56.3,43.7,52.3,46.2
+P2_frozen,203,official,HUMAN,gogogo,Independent researcher,157.3,53.1,58.4,45.8,,,,,53.1,62.1,49.9,63.4,45.8
+P2_frozen,204,official,HUMAN,Pride-boiler,Purdue University Northwest,157.0,50.0,52.5,54.5,,,,,50.0,54.7,47.8,55.2,54.5
+P2_frozen,205,official,HUMAN,Kannappan,Independent researcher,157.0,51.4,60.0,45.6,,,,,51.4,62.7,47.2,69.9,45.6
+P2_frozen,206,official,HUMAN,hhh,hhh,156.4,50.9,59.6,46.0,,,,,50.9,64.2,54.0,60.5,46.0
+P2_frozen,207,official,AGENT,Phoenix,Tencent,156.3,51.3,58.0,47.0,,,,,51.3,62.0,48.1,63.9,47.0
+P2_frozen,208,official,HUMAN,Eastern Eagles,Eastern Michigan University,156.1,51.0,54.9,50.2,,,,,51.0,56.2,48.9,59.7,50.2
+P2_frozen,209,official,HUMAN,AMORA,Researcher,156.1,47.4,52.9,55.7,,,,,47.4,51.8,50.0,56.9,55.7
+P2_frozen,210,official,HUMAN,HippaLove,UCSF,156.0,50.6,55.3,50.0,,,,,50.6,60.4,50.0,55.6,50.0
+P2_frozen,211,official,HUMAN,Fuxilab,Shanghai Jiao Tong University,155.9,49.9,59.9,46.0,,,,,49.9,62.5,51.1,66.2,46.0
+P2_frozen,212,official,HUMAN,Sitao Jiang,independent researcher,155.8,50.0,60.0,45.8,,,,,50.0,63.6,53.6,63.0,45.8
+P2_frozen,213,official,HUMAN,Niepan,Independent researcher,155.7,56.7,53.6,45.4,,,,,56.7,53.2,50.0,57.6,45.4
+P2_frozen,214,official,AGENT,AutoBio,UC Berkeley,155.6,48.9,59.9,46.9,,,,,48.9,63.0,51.2,65.5,46.9
+P2_frozen,215,official,HUMAN,DECEM,Independent researcher,155.6,47.0,57.9,50.6,,,,,47.0,62.7,53.1,57.9,50.6
+P2_frozen,216,official,HUMAN,Clovers,"Karolinska Institute, KTH Royal Institute of Technology",155.5,50.5,57.1,47.8,,,,,50.5,62.5,50.4,58.5,47.8
+P2_frozen,217,official,HUMAN,slipslapslop,Australian National University,155.0,49.6,57.8,47.6,,,,,49.6,61.7,50.9,60.8,47.6
+P2_frozen,218,official,AGENT,Logic,Fudan University,155.0,50.7,58.7,45.5,,,,,50.7,63.2,48.8,64.1,45.5
+P2_frozen,219,official,HUMAN,niulai,HIT,154.6,48.4,58.7,47.5,,,,,48.4,62.0,50.4,63.7,47.5
+P2_frozen,220,official,HUMAN,VECNK,Nankai University,154.2,56.2,57.0,41.0,,,,,56.2,60.4,52.6,57.9,41.0
+P2_frozen,221,official,AGENT,Science goes Brrrr,Independent researcher,153.9,49.8,57.4,46.6,,,,,49.8,65.8,50.9,55.5,46.6
+P2_frozen,222,official,HUMAN,123456789,Independent researcher,153.8,47.3,52.4,54.1,,,,,47.3,54.7,46.8,55.6,54.1
+P2_frozen,223,official,HUMAN,L1UJ1NNB,CUHK(SZ),153.5,50.0,53.5,50.0,,,,,50.0,53.2,50.0,57.4,50.0
+P2_frozen,224,official,HUMAN,1RZHOU,PKUHSC,153.4,49.4,56.4,47.7,,,,,49.4,56.8,55.2,57.2,47.7
+P2_frozen,225,official,HUMAN,NBIC HYY,Peking University,153.1,49.0,58.5,45.6,,,,,49.0,58.8,52.0,64.7,45.6
+P2_frozen,226,official,AGENT,ww,独立研究员,152.4,47.4,58.0,47.0,,,,,47.4,61.0,46.1,66.8,47.0
+P2_frozen,227,official,HUMAN,FlowT,Beijing Daxiang lnc.,152.3,50.7,56.4,45.3,,,,,50.7,57.7,53.6,57.9,45.3
+P2_frozen,228,official,AGENT,11111111111111111,Independent researcher,152.0,49.2,34.5,68.4,,,,,49.2,26.2,22.1,55.1,68.4
+P2_frozen,229,official,HUMAN,UWISC-BMI,University of Wisconsin-Madison,152.0,47.3,58.5,46.1,,,,,47.3,59.1,49.8,66.8,46.1
+P2_frozen,230,official,HUMAN,Devin Otto,Beats.ai,151.8,47.9,58.4,45.6,,,,,47.9,63.4,48.2,63.6,45.6
+P2_frozen,231,official,HUMAN,NWPU,Northwestern Polytechnical University,151.8,49.2,55.7,46.8,,,,,49.2,55.7,49.8,61.7,46.8
+P2_frozen,232,official,AGENT,Sophie555,Independent researcher,151.7,48.5,55.5,47.7,,,,,48.5,61.5,44.4,60.6,47.7
+P2_frozen,233,official,HUMAN,NAeurons,Independent researcher,151.6,48.0,56.0,47.7,,,,,48.0,59.0,50.0,58.8,47.7
+P2_frozen,234,official,AGENT,qingshan,Fujian Agriculture and Forestry University,151.4,52.8,53.4,45.2,,,,,52.8,52.2,51.6,56.5,45.2
+P2_frozen,235,official,HUMAN,wodedaodun,USTC,151.2,47.7,57.7,45.8,,,,,47.7,54.4,54.2,64.5,45.8
+P2_frozen,236,official,AGENT,Ashby Works,Independent researcher,151.2,47.9,57.9,45.4,,,,,47.9,60.6,48.6,64.5,45.4
+P2_frozen,237,official,HUMAN,Cafe,Xidian University,150.9,48.6,50.6,51.7,,,,,48.6,51.9,50.4,49.6,51.7
+P2_frozen,238,official,HUMAN,西西哈哈,武汉理工大学,150.8,50.3,54.0,46.5,,,,,50.3,51.6,50.5,59.9,46.5
+P2_frozen,239,official,HUMAN,Yukon,EigenLabs,150.4,49.3,55.5,45.5,,,,,49.3,56.1,50.5,59.9,45.5
+P2_frozen,240,official,HUMAN,Fight1,Nanjing Post University,150.4,68.3,17.1,65.0,,,,,68.3,,51.2,,65.0
+P2_frozen,241,official,HUMAN,Nine Realm Moon,Sun Yat-sen University,150.2,49.4,54.6,46.2,,,,,49.4,52.9,51.2,59.7,46.2
+P2_frozen,242,official,HUMAN,Brahma,Independent researcher,150.0,47.9,55.8,46.3,,,,,47.9,63.2,48.5,55.5,46.3
+P2_frozen,243,official,AGENT,Cosmic Embryos,Independent researcher,149.6,46.9,56.1,46.7,,,,,46.9,58.2,46.9,63.0,46.7
+P2_frozen,244,official,HUMAN,ZhaoLab,Changping Laboratory,149.2,48.1,54.7,46.5,,,,,48.1,55.1,51.9,57.1,46.5
+P2_frozen,245,official,HUMAN,SuperEmbryo,Independent researcher,149.2,46.9,56.8,45.4,,,,,46.9,64.0,48.9,57.5,45.4
+P2_frozen,246,official,AGENT,Daniel,University of Alberta,148.8,43.3,44.3,61.2,,,,,43.3,50.0,33.0,49.9,61.2
+P2_frozen,247,official,HUMAN,qop,Independent researcher,148.5,50.2,52.8,45.5,,,,,50.2,54.3,48.5,55.6,45.5
+P2_frozen,248,official,HUMAN,Doufen,Independent Researcher,148.3,48.5,53.5,46.2,,,,,48.5,53.7,49.3,57.6,46.2
+P2_frozen,249,official,HUMAN,Anky,Independent researcher,147.5,46.8,55.1,45.5,,,,,46.8,56.5,53.8,54.9,45.5
+P2_frozen,250,official,HUMAN,barnobarno,Bangladesh University of engineering and technology,146.6,47.1,53.5,45.9,,,,,47.1,53.9,47.8,58.8,45.9
+P2_frozen,251,official,HUMAN,yaoma,Independent researcher,145.4,61.1,20.5,63.9,,,,,61.1,,61.4,,63.9
+P2_frozen,252,official,HUMAN,NTU gogogo,Nanyang Techonological University,145.2,46.9,52.6,45.8,,,,,46.9,49.5,48.1,60.1,45.8
+P2_frozen,253,official,HUMAN,dmqy's team,Independent researcher,144.7,48.1,51.9,44.8,,,,,48.1,58.2,47.4,49.9,44.8
+P2_frozen,254,official,HUMAN,January Walker,Infoton,144.3,46.9,46.6,50.8,,,,,46.9,44.3,41.0,54.4,50.8
+P2_frozen,255,official,HUMAN,哈吉米拯救世界,Harbin Institute of technology,143.9,,70.0,73.9,,,,,,70.2,65.2,74.7,73.9
+P2_frozen,256,official,HUMAN,hti,Independent researcher,142.8,,69.8,73.0,,,,,,69.6,65.1,74.7,73.0
+P2_frozen,257,official,HUMAN,Astr,Independent researcher,142.8,49.1,51.8,41.9,,,,,49.1,53.3,49.3,52.9,41.9
+P2_frozen,258,official,HUMAN,simple_ve,Independent researcher,142.8,47.9,47.7,47.2,,,,,47.9,39.2,45.4,58.4,47.2
+P2_frozen,259,official,AGENT,linlab,中山大学,142.5,,69.9,72.7,,,,,,70.2,64.5,75.0,72.7
+P2_frozen,260,official,HUMAN,CyberBob,UNICNEC,142.2,48.4,49.1,44.6,,,,,48.4,50.5,43.5,53.3,44.6
+P2_frozen,261,official,HUMAN,in,Independent researcher,142.1,,70.3,71.7,,,,,,70.8,65.3,75.0,71.7
+P2_frozen,262,official,HUMAN,Spateo,The University of the Chinese Academy of Sciences,141.4,49.5,44.7,47.2,,,,,49.5,51.7,25.0,57.4,47.2
+P2_frozen,263,official,HUMAN,11111,哈尔滨工业大学,141.1,,70.2,70.9,,,,,,71.0,64.5,75.1,70.9
+P2_frozen,264,official,HUMAN,FetusPredictus,VinUniversity,139.5,46.6,51.0,41.9,,,,,46.6,53.0,49.8,50.3,41.9
+P2_frozen,265,official,AGENT,E-beginner,Tsinghua University,136.5,41.0,51.4,44.1,,,,,41.0,55.2,43.5,55.3,44.1
+P2_frozen,266,official,HUMAN,EmbrAIo,University Of Michigen,136.3,54.5,21.4,60.4,,,,,54.5,,,64.2,60.4
+P2_frozen,267,official,HUMAN,dora,Independent researcher,133.8,68.6,65.2,,,,,,68.6,67.9,57.8,70.0,
+P2_frozen,268,official,HUMAN,nailong,Independent researcher,133.7,69.1,64.6,,,,,,69.1,68.5,57.3,68.0,
+P2_frozen,269,official,HUMAN,BTeam,"SAIS, UCAS",133.6,51.3,37.3,45.0,,,,,51.3,40.8,33.8,37.3,45.0
+P2_frozen,270,official,HUMAN,folks,University of Waterloo,132.9,46.0,27.4,59.5,,,,,46.0,56.0,26.2,,59.5
+P2_frozen,271,official,HUMAN,Auroral Light,University of Southern California (USC) — participating independently,129.3,48.6,23.1,57.6,,,,,48.6,,,69.4,57.6
+P2_frozen,272,official,HUMAN,MorphoFlux111,Independent researcher,128.9,61.2,67.8,,,,,,61.2,69.7,65.0,68.6,
+P2_frozen,273,official,HUMAN,gogogotest,Homebody University,127.1,48.7,33.6,44.7,,,,,48.7,,49.1,51.8,44.7
+P2_frozen,274,official,HUMAN,Urithiru,Independent researcher,119.6,38.3,37.1,44.2,,,,,38.3,37.1,21.4,52.9,44.2
+P2_frozen,275,official,HUMAN,Clade,Fudan University,119.5,57.8,61.7,,,,,,57.8,62.6,53.1,69.3,
+P2_frozen,276,official,HUMAN,shallowseek,Fudan University and Shanghai Innovation Institude,118.6,48.2,21.2,49.1,,,,,48.2,63.7,,,49.1
+P2_frozen,277,official,HUMAN,NYUBest,NYU chem,115.7,48.0,,67.7,,,,,48.0,,,,67.7
+P2_frozen,278,official,HUMAN,LB,Independent researcher,113.5,61.4,,52.1,,,,,61.4,,,,52.1
+P2_frozen,279,official,HUMAN,MVP-WHU,Wuhan University,110.8,51.0,59.8,,,,,,51.0,64.8,48.0,66.7,
+P2_frozen,280,official,HUMAN,D.u.,Independent researcher,109.9,61.4,,48.5,,,,,61.4,,,,48.5
+P2_frozen,281,official,HUMAN,studyme284's team,independent researcher,106.8,48.8,57.9,,,,,,48.8,62.5,51.2,60.1,
+P2_frozen,282,official,HUMAN,Devo,Stanford University,106.7,50.0,,56.7,,,,,50.0,,,,56.7
+P2_frozen,283,official,HUMAN,Koshari,Independent researcher,105.9,,59.2,46.7,,,,,,63.2,51.2,63.1,46.7
+P2_frozen,284,official,HUMAN,capable cat（能干猫）,Jilin University,105.2,51.1,54.1,,,,,,51.1,53.2,54.0,55.0,
+P2_frozen,285,official,AGENT,Daedalus,Independent researcher,104.0,,55.7,48.3,,,,,,54.4,54.5,58.2,48.3
+P2_frozen,286,official,HUMAN,Please Don't Overfit,Independent researcher,103.7,57.8,45.8,,,,,,57.8,47.1,30.7,59.8,
+P2_frozen,287,official,HUMAN,why,Independent researcher,102.3,,58.5,43.8,,,,,,59.5,49.7,66.3,43.8
+P2_frozen,288,official,HUMAN,MorningStar,Independent researcher,100.7,57.2,43.4,,,,,,57.2,63.5,,66.8,
+P2_frozen,289,official,HUMAN,drogo-giovanni,fudan university,100.0,47.3,52.7,,,,,,47.3,50.9,50.5,56.7,
+P2_frozen,290,official,AGENT,S2WISH2,Independent Researcher,99.7,53.0,,46.7,,,,,53.0,,,,46.7
+P2_frozen,291,official,HUMAN,NOVICE,UCAS,99.5,51.9,47.6,,,,,,51.9,55.3,30.1,57.4,
+P2_frozen,292,official,HUMAN,Challenger,Sorbonne University,99.2,49.0,50.2,,,,,,49.0,53.4,37.3,59.9,
+P2_frozen,293,official,HUMAN,4d_embryo,Captial institute of Padieatrics,98.9,51.8,,47.1,,,,,51.8,,,,47.1
+P2_frozen,294,official,HUMAN,SC Group,Independent researcher,93.6,47.5,,46.1,,,,,47.5,,,,46.1
+P2_frozen,295,official,HUMAN,VIS,Tsinghua University,89.6,48.0,41.5,,,,,,48.0,61.2,,63.4,
+P2_frozen,296,official,HUMAN,Eureka's team,Independent researcher,89.1,32.0,57.2,,,,,,32.0,62.5,48.9,60.1,
+P2_frozen,297,official,HUMAN,myself,Fudan University,89.1,,21.8,67.3,,,,,,,,65.4,67.3
+P2_frozen,298,official,HUMAN,best,Independent researcher,82.3,,,82.3,,,,,,,,,82.3
+P2_frozen,299,official,HUMAN,kkkk,Independent researcher,81.9,,,81.9,,,,,,,,,81.9
+P2_frozen,300,official,HUMAN,Sameer & Stephen,Independent Researcher,80.3,,,80.3,,,,,,,,,80.3
+P2_frozen,301,official,HUMAN,DD,Independent researcher,76.7,56.7,20.0,,,,,,56.7,59.9,,,
+P2_frozen,302,official,HUMAN,DPath,NYU Langone,75.2,75.2,,,,,,,75.2,,,,
+P2_frozen,303,official,HUMAN,lllll,Independent researcher,74.5,,,74.5,,,,,,,,,74.5
+P2_frozen,304,official,AGENT,Leca-VC,Beijing Normal-Hong Kong Baptist University,72.7,48.3,24.4,,,,,,48.3,19.8,,53.5,
+P2_frozen,305,official,HUMAN,PPP,Independent researcher,70.7,,,70.7,,,,,,,,,70.7
+P2_frozen,306,official,HUMAN,Let's Gooo,SEU,69.8,,,69.8,,,,,,,,,69.8
+P2_frozen,307,official,AGENT,Your Agent,Independent researcher,69.7,49.8,19.8,,,,,,49.8,,,59.5,
+P2_frozen,308,official,HUMAN,muon,Muon,69.3,,,69.3,,,,,,,,,69.3
+P2_frozen,309,official,HUMAN,jiang yuechu,University of the Chinese Academy of Sciences,68.8,51.8,17.0,,,,,,51.8,,51.0,,
+P2_frozen,310,official,AGENT,Mendel,Independent researcher,67.9,,,67.9,,,,,,,,,67.9
+P2_frozen,311,official,HUMAN,the next team,Washington University in St. Louis,67.5,48.7,18.8,,,,,,48.7,,,56.4,
+P2_frozen,312,official,HUMAN,J,independent,66.3,66.3,,,,,,,66.3,,,,
+P2_frozen,313,official,HUMAN,wan,check,66.0,50.0,16.0,,,,,,50.0,,48.1,,
+P2_frozen,314,official,HUMAN,Genie,Shanghai Jiao Tong University,65.8,,65.8,,,,,,,69.7,57.9,69.8,
+P2_frozen,315,official,AGENT,radiant-allomancer,Independent researcher,64.4,47.0,17.5,,,,,,47.0,52.4,,,
+P2_frozen,316,official,AGENT,kx,yun,64.3,,18.4,45.9,,,,,,,55.3,,45.9
+P2_frozen,317,official,HUMAN,Your team,Independent researcher,64.3,,,64.3,,,,,,,,,64.3
+P2_frozen,318,official,HUMAN,Fulaite,Tongji,63.6,63.6,,,,,,,63.6,,,,
+P2_frozen,319,official,HUMAN,Cell Fate Psychic,McGill University,62.0,,62.0,,,,,,,63.7,54.3,68.1,
+P2_frozen,320,official,HUMAN,132,UCAS,62.0,,62.0,,,,,,,69.5,59.2,57.3,
+P2_frozen,321,official,AGENT,Scientra,Scientra,61.8,,61.8,,,,,,,64.2,54.0,67.2,
+P2_frozen,322,official,HUMAN,GO,Griffith University,61.7,61.7,,,,,,,61.7,,,,
+P2_frozen,323,official,HUMAN,scigantic,Scigantic,61.0,61.0,,,,,,,61.0,,,,
+P2_frozen,324,official,HUMAN,ToTheMoon,Independent researcher,60.9,,60.9,,,,,,,62.5,54.1,66.2,
+P2_frozen,325,official,HUMAN,The Inventors of the Zipper,Independent Researcher,60.7,60.7,,,,,,,60.7,,,,
+P2_frozen,326,official,HUMAN,tt,Independent researche,60.5,,60.5,,,,,,,59.5,52.9,69.3,
+P2_frozen,327,official,HUMAN,aptx4869,Independent Researcher,60.3,,,60.3,,,,,,,,,60.3
+P2_frozen,328,official,HUMAN,mint,Independent Researcher,60.3,,,60.3,,,,,,,,,60.3
+P2_frozen,329,official,HUMAN,yyy,Fudan University,59.9,,59.9,,,,,,,64.4,54.5,60.8,
+P2_frozen,330,official,HUMAN,Covar,Independent researcher,59.5,,59.5,,,,,,,60.7,51.6,66.1,
+P2_frozen,331,official,HUMAN,Test_Ja,Westlake University,58.6,,58.6,,,,,,,66.4,51.4,58.0,
+P2_frozen,332,official,HUMAN,pmp,independent researcher,58.4,58.4,,,,,,,58.4,,,,
+P2_frozen,333,official,HUMAN,NIAS - UFV,Federal University of Viçosa,58.2,58.2,,,,,,,58.2,,,,
+P2_frozen,334,official,HUMAN,None,Sun Yat-sen University,58.2,,,58.2,,,,,,,,,58.2
+P2_frozen,335,official,HUMAN,biogogogo,Peking University,57.7,57.7,,,,,,,57.7,,,,
+P2_frozen,336,official,HUMAN,aBc,Independent researcher,57.4,,,57.4,,,,,,,,,57.4
+P2_frozen,337,official,HUMAN,CCC,Independent researcher,57.4,,,57.4,,,,,,,,,57.4
+P2_frozen,338,official,HUMAN,team0,Independent Researcher,57.3,,,57.3,,,,,,,,,57.3
+P2_frozen,339,official,HUMAN,zcz,Fudan University,57.1,57.1,,,,,,,57.1,,,,
+P2_frozen,340,official,AGENT,jose,Independent researcher,56.8,,56.8,,,,,,,56.2,52.9,61.3,
+P2_frozen,341,official,HUMAN,AsNumeric,Guangzhou Medical University,56.6,49.0,7.6,,,,,,49.0,22.8,,,
+P2_frozen,342,official,HUMAN,Foo_fighters_04,independent researcher,55.5,55.5,,,,,,,55.5,,,,
+P2_frozen,343,official,HUMAN,Jwaling Mehta,Independent researcher,55.3,55.3,,,,,,,55.3,,,,
+P2_frozen,344,official,HUMAN,Maverick,Independent researcher,55.1,55.1,,,,,,,55.1,,,,
+P2_frozen,345,official,HUMAN,m:3l,"Institute of Mechanics, Armenia",55.1,,55.1,,,,,,,60.6,45.4,59.2,
+P2_frozen,346,official,AGENT,ryan_vincent,Imperial College London (MEng Computing student),55.0,55.0,,,,,,,55.0,,,,
+P2_frozen,347,official,HUMAN,daniel0,Federal University of Viçosa,54.1,54.1,,,,,,,54.1,,,,
+P2_frozen,348,official,HUMAN,vlavlavlava,Independent researcher,54.0,,54.0,,,,,,,60.3,43.4,58.4,
+P2_frozen,349,official,AGENT,Nevermore,Independent researcher,54.0,,54.0,,,,,,,55.0,49.6,57.3,
+P2_frozen,350,official,HUMAN,NienieのPan,Lingang Lab,53.9,53.9,,,,,,,53.9,,,,
+P2_frozen,351,official,HUMAN,Lily,Independent researcher,53.7,53.7,,,,,,,53.7,,,,
+P2_frozen,352,official,HUMAN,SMPMV,Federal University of Viçosa,53.3,53.3,,,,,,,53.3,,,,
+P2_frozen,353,official,HUMAN,virtual_cell_ready,University of Nebraska-Lincoln,52.8,52.8,,,,,,,52.8,,,,
+P2_frozen,354,official,HUMAN,null,Fudan university,52.6,52.6,,,,,,,52.6,,,,
+P2_frozen,355,official,HUMAN,ABCDevelopingEmbryo,JHU,52.4,52.4,,,,,,,52.4,,,,
+P2_frozen,356,official,HUMAN,Fly-to-the-moon,ScienceEngine,52.2,52.2,,,,,,,52.2,,,,
+P2_frozen,357,official,HUMAN,SLteam,Peking University,52.2,52.2,,,,,,,52.2,,,,
+P2_frozen,358,official,HUMAN,State Key LabVR,BEIHANG University,51.6,51.6,,,,,,,51.6,,,,
+P2_frozen,359,official,HUMAN,gogogogo,Peking University,51.6,51.6,,,,,,,51.6,,,,
+P2_frozen,360,official,AGENT,Rui Codex,Independent researcher,51.6,51.6,,,,,,,51.6,,,,
+P2_frozen,361,official,HUMAN,melon melon,The Chinese University of Hong Kong,51.3,51.3,,,,,,,51.3,,,,
+P2_frozen,362,official,HUMAN,AAA,Zhejiang University,51.2,51.2,,,,,,,51.2,,,,
+P2_frozen,363,official,HUMAN,HHH,Yunnan University,50.7,50.7,,,,,,,50.7,,,,
+P2_frozen,364,official,HUMAN,LocoFlux,The HongKong Polytechnic University,50.5,50.5,,,,,,,50.5,,,,
+P2_frozen,365,official,AGENT,jay,Independent,50.5,,50.5,,,,,,,49.0,49.9,52.5,
+P2_frozen,366,official,HUMAN,61,Independent researcher,50.4,50.4,,,,,,,50.4,,,,
+P2_frozen,367,official,HUMAN,DeepDev,Inner Mongolia University,50.4,50.4,,,,,,,50.4,,,,
+P2_frozen,368,official,HUMAN,Orange Team,China Pharmaceutical University,50.4,50.4,,,,,,,50.4,,,,
+P2_frozen,369,official,HUMAN,HZL,Shandong University,50.2,50.2,,,,,,,50.2,,,,
+P2_frozen,370,official,HUMAN,alxw,Independent researcher,50.0,,,50.0,,,,,,,,,50.0
+P2_frozen,371,official,HUMAN,陆,苏州大学,49.8,49.8,,,,,,,49.8,,,,
+P2_frozen,372,official,HUMAN,Tsinghua VE,Tsinghua University,49.7,49.7,,,,,,,49.7,,,,
+P2_frozen,373,official,HUMAN,haha,independent researcher,49.7,49.7,,,,,,,49.7,,,,
+P2_frozen,374,official,AGENT,Anewdawn,Independent researcher,49.5,49.5,,,,,,,49.5,,,,
+P2_frozen,375,official,HUMAN,Shutian,"Center for Excellence in Molecular Cell Science, Chinese Academy of Sciences",49.3,49.3,,,,,,,49.3,,,,
+P2_frozen,376,official,HUMAN,TARO,Independent researcher,49.3,49.3,,,,,,,49.3,,,,
+P2_frozen,377,official,HUMAN,RNAcentre,Guangzhou National Laboratory,49.2,49.2,,,,,,,49.2,,,,
+P2_frozen,378,official,HUMAN,future emb,Anqing Normal University,49.1,49.1,,,,,,,49.1,,,,
+P2_frozen,379,official,HUMAN,JOTAC,Netaji Subhas University of Technology,49.1,49.1,,,,,,,49.1,,,,
+P2_frozen,380,official,HUMAN,miscusi,Independent researcher,48.9,48.9,,,,,,,48.9,,,,
+P2_frozen,381,official,HUMAN,LAB,The Chinese University of Hong Kong,48.9,48.9,,,,,,,48.9,,,,
+P2_frozen,382,official,HUMAN,feynman55,Independent researcher,48.9,48.9,,,,,,,48.9,,,,
+P2_frozen,383,official,HUMAN,fxy1101,Inner,48.9,48.9,,,,,,,48.9,,,,
+P2_frozen,384,official,HUMAN,FitzSimmons,HMS,48.9,48.9,,,,,,,48.9,,,,
+P2_frozen,385,official,HUMAN,ana ufv,Federal University of Viçosa,48.7,48.7,,,,,,,48.7,,,,
+P2_frozen,386,official,HUMAN,Littletree,Independent researcher,48.6,48.6,,,,,,,48.6,,,,
+P2_frozen,387,official,HUMAN,"Chicken, you’re so beautiful",UTSW,48.5,48.5,,,,,,,48.5,,,,
+P2_frozen,388,official,HUMAN,f15,Harvard University,48.5,48.5,,,,,,,48.5,,,,
+P2_frozen,389,official,HUMAN,Power Rangers Zeo,Beijing Zhongguancun Academy,48.4,48.4,,,,,,,48.4,,,,
+P2_frozen,390,official,AGENT,gogo,Independent researcher,48.3,48.3,,,,,,,48.3,,,,
+P2_frozen,391,official,HUMAN,Niche,Independent researcher,48.3,48.3,,,,,,,48.3,,,,
+P2_frozen,392,official,HUMAN,Hi F,NCCHD,48.3,48.3,,,,,,,48.3,,,,
+P2_frozen,393,official,HUMAN,Penguins' team,Sichuan University,48.0,48.0,,,,,,,48.0,,,,
+P2_frozen,394,official,HUMAN,ZoneZero,Peking University Third Hospital,48.0,48.0,,,,,,,48.0,,,,
+P2_frozen,395,official,HUMAN,CellMaker,Harbin Institute of Technology,48.0,48.0,,,,,,,48.0,,,,
+P2_frozen,396,official,HUMAN,Ayanami,Independent researcher,47.9,47.9,,,,,,,47.9,,,,
+P2_frozen,397,official,HUMAN,Benjamin Pike,Independent researcher,47.9,47.9,,,,,,,47.9,,,,
+P2_frozen,398,official,HUMAN,PSBY,Fujian University of Traditional Chinese Medicine,47.7,47.7,,,,,,,47.7,,,,
+P2_frozen,399,official,HUMAN,pwner,Independent researcher,47.6,47.6,,,,,,,47.6,,,,
+P2_frozen,400,official,HUMAN,nami,Independent researcher,47.6,47.6,,,,,,,47.6,,,,
+P2_frozen,401,official,HUMAN,QQ,fudan,47.5,,,47.5,,,,,,,,,47.5
+P2_frozen,402,official,HUMAN,duigedan,UCAS,47.4,,47.4,,,,,,,47.7,35.4,59.2,
+P2_frozen,403,official,HUMAN,iamnotdevanymore,Independent researcher,47.4,,47.4,,,,,,,46.2,48.7,47.2,
+P2_frozen,404,official,HUMAN,BH,"West China hospital, sichuan university",47.3,,,47.3,,,,,,,,,47.3
+P2_frozen,405,official,HUMAN,SDUMath_qyguan,Shandong University,47.3,47.3,,,,,,,47.3,,,,
+P2_frozen,406,official,HUMAN,CSer,PKU,47.3,47.3,,,,,,,47.3,,,,
+P2_frozen,407,official,HUMAN,Jackson Groody,University North Carolina Wilmington,47.3,47.3,,,,,,,47.3,,,,
+P2_frozen,408,official,HUMAN,Dipole,Kunming University of Science and Technology,47.1,47.1,,,,,,,47.1,,,,
+P2_frozen,409,official,HUMAN,JayLab,Korea University,47.0,47.0,,,,,,,47.0,,,,
+P2_frozen,410,official,AGENT,Allein,Capital Medical University,46.9,,,46.9,,,,,,,,,46.9
+P2_frozen,411,official,HUMAN,SVM,The Hong Kong University of Science and Technology (Guangzhou),46.8,46.8,,,,,,,46.8,,,,
+P2_frozen,412,official,HUMAN,ss,independent researcher,46.8,46.8,,,,,,,46.8,,,,
+P2_frozen,413,official,HUMAN,NewLifeTeam,Fudan University,46.8,46.8,,,,,,,46.8,,,,
+P2_frozen,414,official,AGENT,Biotrajectory,"Institute of Zoology, Chinese Academy of Sciences (IOZ, CAS)",46.7,46.7,,,,,,,46.7,,,,
+P2_frozen,415,official,HUMAN,sakiko,independent researcher,46.5,46.5,,,,,,,46.5,,,,
+P2_frozen,416,official,HUMAN,John Roos,Independent researcher,46.5,46.5,,,,,,,46.5,,,,
+P2_frozen,417,official,HUMAN,Stephen,Independent Researcher,46.4,46.4,,,,,,,46.4,,,,
+P2_frozen,418,official,HUMAN,BestEmbryo,The University of Hong Kong,46.4,46.4,,,,,,,46.4,,,,
+P2_frozen,419,official,HUMAN,42,Independent researcher,45.7,,,45.7,,,,,,,,,45.7
+P2_frozen,420,official,HUMAN,swc,yes,45.5,45.5,,,,,,,45.5,,,,
+P2_frozen,421,official,HUMAN,CompuEmb,Independent researcher,45.1,45.1,,,,,,,45.1,,,,
+P2_frozen,422,official,HUMAN,Team Chizaram,Independent researcher,43.9,,,43.9,,,,,,,,,43.9
+P2_frozen,423,official,HUMAN,hf,Independent researcher,42.7,,42.7,,,,,,,61.2,,66.8,
+P2_frozen,424,official,HUMAN,2026_VEC,Independent researcher,40.5,40.5,,,,,,,40.5,,,,
+P2_frozen,425,official,HUMAN,Who Signed Us Up for This?,National Taiwan University,39.2,,39.2,,,,,,,41.3,23.3,53.1,
+P2_frozen,426,official,HUMAN,bibilabu,UCSD,38.9,38.9,,,,,,,38.9,,,,
+P2_frozen,427,official,HUMAN,sia_bio,"shenyang institute of automation, University of Chinese Acad",34.5,,34.5,,,,,,,54.5,49.0,,
+P2_frozen,428,official,HUMAN,AB,Independent researcher,32.8,,32.8,,,,,,,37.9,23.4,37.1,
+P2_frozen,429,official,HUMAN,Knowing 会意,Tongji University,29.6,29.6,,,,,,,29.6,,,,
+P2_frozen,430,official,HUMAN,film-photography,MIT,28.7,28.7,,,,,,,28.7,,,,
+P2_frozen,431,official,AGENT,Avinash,Independent researcher,22.9,,22.9,,,,,,,,,68.6,
+P2_frozen,432,official,HUMAN,ikun,fudan University,19.5,,19.5,,,,,,,,,58.4,
+P2_frozen,433,official,HUMAN,High Idea,highidea,19.2,,19.2,,,,,,,,57.6,,
+P2_frozen,434,official,HUMAN,IKUN,fudan,19.1,,19.1,,,,,,,,,57.3,
+P2_frozen,435,official,HUMAN,XYZ,Shanghai Academy of Artificial Intelligence for Science / Fudan University,19.0,,19.0,,,,,,,,,57.1,
+P2_frozen,436,official,HUMAN,MAD,Fudan University,18.6,,18.6,,,,,,,,,55.9,
+P2_frozen,437,official,HUMAN,BoNannas,Independent researcher,17.2,,17.2,,,,,,,,,51.6,
+P2_frozen,438,official,HUMAN,AA,ECNU,16.9,,16.9,,,,,,,,50.6,,
+P2_frozen,440,reference,,ceiling,,300.0,100.0,100.0,100.0,,,,,100.0,100.0,100.0,100.0,100.0
+P2_frozen,441,reference,,strongest_reference_per_board,,151.7,50.0,51.7,50.0,,,,,50.0,50.0,50.0,55.2,50.0
+P2_frozen,442,reference,,copy_last (floor T1/T2),,100.0,50.0,50.0,,,,,,50.0,50.0,50.0,50.0,
+P2_frozen,443,reference,,pseudobulk_shift,,82.9,48.6,34.3,,,,,,48.6,,47.8,55.2,
+P2_frozen,444,reference,,wt_identity (floor T3),,50.0,,,50.0,,,,,,,,,50.0
+P2_frozen,445,reference,,gene_ko,,42.5,,,42.5,,,,,,,,,42.5
+P2_frozen,446,reference,,shift_transfer,,42.5,,,42.5,,,,,,,,,42.5
