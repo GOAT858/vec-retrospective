@@ -205,7 +205,7 @@ Offered constructively, for the organisers and for anyone designing a similar be
 python3 analysis/analyze.py data/leaderboard_snapshot_2026-11-27.csv
 ```
 
-The snapshot lists team names and affiliations exactly as they appear on the public leaderboard and adds nothing else.
+The snapshot lists team names and affiliations as they appear on the public leaderboard, except that five fields containing an email address or a phone number are replaced with `[contact removed]`. It adds nothing else.
 
 ---
 
