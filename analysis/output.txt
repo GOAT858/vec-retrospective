@@ -1,0 +1,60 @@
+== Field ==
+P3 official teams by track: {'HUMAN': 488, 'AGENT': 97}
+P3 teams scored on all three tasks: 356 of 585
+Frozen P2 official teams: 437
+
+== P3 test boards (all official teams) ==
+T1 temporal (E12.5)                {'n': 453, 'below_floor': 5, 'p10': 67.1, 'median': 74.7, 'p90': 81.7, 'max': 89.0}
+T2 heart extrapolation (E12.5)     {'n': 439, 'below_floor': 111, 'p10': 47.7, 'median': 60.6, 'p90': 74.7, 'max': 81.4}
+T2 embryo interpolation (E7.75)    {'n': 419, 'below_floor': 3, 'p10': 65.6, 'median': 70.0, 'p90': 80.2, 'max': 84.2}
+T3 beta-catenin knockout           {'n': 442, 'below_floor': 25, 'p10': 50.9, 'median': 67.0, 'p90': 74.9, 'max': 79.9}
+Total (sum of T1+T2+T3)            {'n': 585, 'below_floor': 50, 'p10': 53.7, 'median': 181.6, 'p90': 227.6, 'max': 248.0}
+
+== Top of the P3 board ==
+#1, #10, #30 totals: 248.0 238.3 233.9
+HUMAN: complete n=274, best=248.0, median total=199.7, median T1 temporal=75.3, median T2 heart extrapolation=60.5, median T2 embryo interpolation=69.9, median T3 beta-catenin knockout=65.4, heart-extrap below floor=73
+AGENT: complete n=82, best=238.3, median total=198.95, median T1 temporal=72.35, median T2 heart extrapolation=54.5, median T2 embryo interpolation=69.5, median T3 beta-catenin knockout=67.0, heart-extrap below floor=24
+
+== Heart extrapolation histogram (5-point bins) ==
+ 20-24   1
+ 30-34  # 3
+ 35-39  ## 4
+ 40-44  ####### 15
+ 45-49  ############################################ 88
+ 50-54  ############################### 63
+ 55-59  ################### 39
+ 60-64  ############################## 60
+ 65-69  ################################# 67
+ 70-74  ############################ 56
+ 75-79  ##################### 42
+ 80-84   1
+
+== Validation (frozen P2) -> test (P3) transfer ==
+Teams matched by exact team name + affiliation: 145
+Total                              n=145  Spearman rho=0.43
+T1 E10.5 -> E12.5                  n=122  Spearman rho=0.4
+T2 heart extrap E10.5 -> E12.5     n=113  Spearman rho=0.41
+T2 embryo interp E7.5 -> E7.75     n=113  Spearman rho=0.42
+T3 Gata4 KO -> beta-catenin KO     n=112  Spearman rho=0.11
+
+Frozen-P2 top 10 -> P3 position (absent = no match by name + affiliation):
+  P2 #1  Ivan & Arnav         -> P3 #46 (T3 86.7 -> 72.5)
+  P2 #2  VCDesign             -> P3 #219 (T3 81.6 -> 57.7)
+  P2 #3  Anonymous            -> P3 #17 (T3 81.0 -> 75.5)
+  P2 #4  Bat                  -> P3 #84 (T3 82.2 -> 69.5)
+  P2 #5  cookie               -> P3 #52 (T3 80.6 -> 74.5)
+  P2 #6  EmbryoForge          -> P3 #276 (T3 79.7 -> 50.0)
+  P2 #7  KanyeWest            -> P3 #119 (T3 80.7 -> 71.4)
+  P2 #8  Eternal Existence    -> P3 #110 (T3 79.6 -> 67.7)
+  P2 #9  Omazili Manbo        -> P3 #158 (T3 77.6 -> 63.5)
+  P2 #10 syl                  -> absent
+P3 top 20 that also appear in frozen P2 under the same name + affiliation: 2
+
+== Reference rows (frozen P2 validation boards) ==
+  ceiling                          {'t1_e10_5': '100.0', 't2_heart_interp_e8_5': '100.0', 't2_heart_extrap_e10_5': '100.0', 't2_embryo_interp_e7_5': '100.0', 't3_gata4': '100.0'}
+  strongest_reference_per_board    {'t1_e10_5': '50.0', 't2_heart_interp_e8_5': '50.0', 't2_heart_extrap_e10_5': '50.0', 't2_embryo_interp_e7_5': '55.2', 't3_gata4': '50.0'}
+  copy_last (floor T1/T2)          {'t1_e10_5': '50.0', 't2_heart_interp_e8_5': '50.0', 't2_heart_extrap_e10_5': '50.0', 't2_embryo_interp_e7_5': '50.0'}
+  pseudobulk_shift                 {'t1_e10_5': '48.6', 't2_heart_extrap_e10_5': '47.8', 't2_embryo_interp_e7_5': '55.2'}
+  wt_identity (floor T3)           {'t3_gata4': '50.0'}
+  gene_ko                          {'t3_gata4': '42.5'}
+  shift_transfer                   {'t3_gata4': '42.5'}
