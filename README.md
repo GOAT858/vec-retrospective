@@ -2,6 +2,8 @@
 
 **What the test leaderboard says, why validation scores misled people, and what to do differently next time.**
 
+English · [简体中文](README.zh-CN.md) · [Workshop slides](slides/)
+
 Final submissions closed on 25 November 2026. This guide reads the provisional test leaderboard as it stood on 27 November, sets it next to the frozen validation standings and the published scoring rules, and turns the result into practical lessons for entrants, workshop attendees and anyone planning a future edition.
 
 > **Status of the numbers.** The leaderboard is provisional. The organisers are still checking entries against the rules, and official results are announced at the NeurIPS workshop on 12 December 2026. Nothing here names a winner, and positions may change. Every figure below comes from [`data/leaderboard_snapshot_2026-11-27.csv`](data/leaderboard_snapshot_2026-11-27.csv) and can be regenerated with [`analysis/analyze.py`](analysis/analyze.py) (standard-library Python, no dependencies). The full output is in [`analysis/output.txt`](analysis/output.txt).
@@ -177,7 +179,7 @@ Offered constructively, for the organisers and for anyone designing a similar be
 - **Validate perturbations on more than one knockout.** With one validation knockout, the T3 leaderboard rewarded fitting one response. Two or three validation perturbations of different classes would make P2 rankings far more informative about the hidden test.
 - **Publish test-board anchors and per-metric breakdowns after the close.** Validation anchors are public. Test anchors and per-metric skills for the final boards would let everyone run the analysis above per metric rather than per task.
 - **Version-stamp every score.** Show the scorer version on each leaderboard row and in each score report, and announce metric changes (such as the open PSS/TSR change in [aristoteleo/veckit#6](https://github.com/aristoteleo/veckit/pull/6)) with a date and a before/after on the reference rows.
-- **Resolve the T1 gene-panel question publicly.** [aristoteleo/veckit#3](https://github.com/aristoteleo/veckit/issues/3) asks whether the offline T1 scorer uses the 500-gene panel or all 32,285 genes. It was still open at the time of writing.
+- **Close the loop on answered questions in the code.** [aristoteleo/veckit#3](https://github.com/aristoteleo/veckit/issues/3) asked whether the offline T1 scorer uses the 500-gene panel or all 32,285 genes. A maintainer answered on 19 August: T1 uses the full transcriptome, no score is affected, and the "500-gene" wording in `T1/metrics_v2.py` is a stale docstring. The issue and the docstring were both still unchanged at the time of writing, so anyone reading the code still meets the wrong description.
 - **Make the community resources list reviewable.** Over 900 filings were listed by the end, many of them near-duplicates or the same item in many languages. Grouping translations under one entry and showing review status clearly would help newcomers find the few tools they need.
 - **Avoid moving deadlines forward.** Even with notice, an earlier deadline costs most for teams with the least slack, often students and early-career researchers.
 
